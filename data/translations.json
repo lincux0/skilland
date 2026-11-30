@@ -215,6 +215,12 @@
     "provider": "manual",
     "at": "2026-11-15T13:12:02.477Z"
   },
+  "mattpocock/skills/perfect-docs": {
+    "zh": "图书馆文档站点的目标状态：快速入门、学习、指南和参考、每个事实一个主页、以学习图顺序教授的概念、对照源检查的每个代码示例、涵盖的每个导出、严格的交叉链接、每个移动 URL 的重定向。在编写、重组或审核文档站点、决定文档的所属位置或添加检查以保持文档忠实于代码时使用。",
+    "source": "7aceab66082877f6",
+    "provider": "google",
+    "at": "2026-11-30T13:55:13.522Z"
+  },
   "mattpocock/skills/pr": {
     "zh": "撰写 Pull Request 描述时使用。",
     "source": "85b9d8ec07c5f18e",
