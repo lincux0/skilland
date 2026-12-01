@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:54:56.306Z",
+  "generatedAt": "2026-12-01T21:25:17.519Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -19,9 +19,9 @@
     },
     {
       "fullName": "vercel-labs/skills",
-      "commit": "281623211e5a315d8c60dc08bf5cd911c1d8fd46",
+      "commit": "6de9f49a6025650df82d05dabae7a0a5c3f254ad",
       "mode": "tarball",
-      "tarballBytes": 463211,
+      "tarballBytes": 488171,
       "skills": 1,
       "treeTruncated": false
     },
@@ -43,17 +43,17 @@
     },
     {
       "fullName": "remotion-dev/skills",
-      "commit": "a3f4098a2afd0e13f6a6f8c8760e275f75457ea9",
+      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
       "mode": "tarball",
-      "tarballBytes": 285065,
+      "tarballBytes": 285172,
       "skills": 14,
       "treeTruncated": false
     },
     {
       "fullName": "prisma/skills",
-      "commit": "b4bebffd0d0c3499c3d342f69380886a28e28880",
+      "commit": "6d56d7def81044e9b02dd2eefcd1edaf833cbe6d",
       "mode": "tarball",
-      "tarballBytes": 103720,
+      "tarballBytes": 104118,
       "skills": 11,
       "treeTruncated": false
     },
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "3f43a2affd9944298104b7bb39d5f241aef85e91",
+      "commit": "f70fe8d918b364ad735d5535c853893d15d32cdb",
       "mode": "tarball",
-      "tarballBytes": 5150902,
+      "tarballBytes": 5154969,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "adadb05629fd2a12717e1db6b4aa698116b6c3c9",
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
       "mode": "tarball",
-      "tarballBytes": 286052,
+      "tarballBytes": 286145,
       "skills": 40,
       "treeTruncated": false
     }
@@ -89,8 +89,8 @@
     "complete": 105,
     "partial": 9,
     "criticalFlags": 0,
-    "translated": 1,
-    "translationPending": 1,
+    "translated": 0,
+    "translationPending": 0,
     "translationFailed": 0
   }
 }
