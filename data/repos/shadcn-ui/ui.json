@@ -5,13 +5,13 @@
     "repo": "ui",
     "fullName": "shadcn-ui/ui",
     "url": "https://github.com/shadcn-ui/ui",
-    "stars": 129666,
+    "stars": 129816,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
     "headCommit": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
     "archived": false,
-    "pushedAt": "2026-12-01T11:38:05Z"
+    "pushedAt": "2026-12-02T07:31:42Z"
   },
   "skills": [
     {
@@ -32,7 +32,7 @@
       },
       "snapshot": {
         "commit": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
-        "syncedAt": "2026-12-01T21:25:29.068Z",
+        "syncedAt": "2026-12-03T02:34:44.951Z",
         "skillMdHash": "64c879f6f1eab0decc306ca52ad32d41327c05c4d2fb7e708335e956c61dadf8",
         "bundleHash": "0a4f5240b778003c9fcb3bccb7e0d13a013cdefb15191a58061eaa1ba73becaa",
         "filesFetched": 10,
@@ -132,7 +132,7 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-01T21:25:29.068Z",
+        "scannedAt": "2026-12-03T02:34:44.951Z",
         "scannedCommit": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
         "scannedBundleHash": "0a4f5240b778003c9fcb3bccb7e0d13a013cdefb15191a58061eaa1ba73becaa"
       },
@@ -167,8 +167,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:23.843Z",
-        "lastSyncedAt": "2026-12-01T21:25:29.068Z",
-        "upstreamUpdatedAt": "2026-12-01T11:38:05Z"
+        "lastSyncedAt": "2026-12-03T02:34:44.951Z",
+        "upstreamUpdatedAt": "2026-12-02T07:31:42Z"
       }
     },
     {
@@ -192,7 +192,7 @@
       },
       "snapshot": {
         "commit": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
-        "syncedAt": "2026-12-01T21:25:29.068Z",
+        "syncedAt": "2026-12-03T02:34:44.951Z",
         "skillMdHash": "93951e5e83f616a3e046491c00d770bd54c0a64164706cd1191822a233d27592",
         "bundleHash": "c40bb98784690354cfc7cb34ed59b5ee8b1432cbc95b643540f3186a03acf480",
         "filesFetched": 21,
@@ -419,7 +419,7 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-01T21:25:29.068Z",
+        "scannedAt": "2026-12-03T02:34:44.951Z",
         "scannedCommit": "c1ead5c92572ce6e95dc7bb3221feaf2b3aa59a7",
         "scannedBundleHash": "c40bb98784690354cfc7cb34ed59b5ee8b1432cbc95b643540f3186a03acf480"
       },
@@ -456,8 +456,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-01T21:25:29.068Z",
-        "upstreamUpdatedAt": "2026-12-01T11:38:05Z"
+        "lastSyncedAt": "2026-12-03T02:34:44.951Z",
+        "upstreamUpdatedAt": "2026-12-02T07:31:42Z"
       }
     }
   ]

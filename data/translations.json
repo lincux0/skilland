@@ -480,10 +480,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "prisma/skills/prisma-orm-setup": {
-    "zh": "在应用中搭建 Prisma ORM、连接数据库，或排查已有 Prisma 6/7/8 项目的连接问题。",
-    "source": "0001aa750ba01e05",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "在应用程序中设置 Prisma ORM，连接其数据库，或对现有 Prisma 6、7 或 8 应用程序的连接进行故障排除，包括缺少“DATABASE_URL”、占位符或无法访问。将新应用程序默认为 Prisma ORM 8 并加载包拥有的 prisma-8 技能；将现有的 Prisma 6/7 应用程序保留在其版本上，并提供 PostgreSQL、MySQL、SQLite、SQL Server、CockroachDB、MongoDB 和 Prisma Postgres 的提供商参考。",
+    "source": "4daa4dfda016abd3",
+    "provider": "google",
+    "at": "2026-12-03T02:34:51.442Z"
   },
   "prisma/skills/prisma-postgres": {
     "zh": "prisma-postgres-setup 的兼容别名；仅在已有集成显式调用时使用。",
