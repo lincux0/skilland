@@ -600,10 +600,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "shadcn-ui/ui/shadcn": {
-    "zh": "用 shadcn/ui 组件和项目设计规范构建界面。",
-    "source": "18f33232ed0334f2",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.476Z"
+    "zh": "管理 shadcn 组件和项目 - 添加、搜索、修复、调试、样式化和编写 UI，包括聊天界面。提供项目上下文、组件文档和使用示例。适用于使用 shadcn/ui、组件注册表、预设、--preset 代码或任何具有 Components.json 文件的项目。还会触发“shadcn init”、“使用 --preset 创建应用程序”、“切换到 --preset”，以及构建设计系统或将 DESIGN.md 或品牌规范应用于 shadcn/ui，包括 UI SDK（`--base ui-sdk`）。",
+    "source": "92c9252121df3947",
+    "provider": "google",
+    "at": "2026-12-04T04:30:03.528Z"
   },
   "supabase/agent-skills/supabase": {
     "zh": "任何涉及 Supabase 的任务：数据库、Auth、Edge Functions、Realtime、Storage、CLI、MCP、迁移、RLS 与排错。",
