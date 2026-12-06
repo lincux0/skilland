@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T12:10:38.695Z",
+  "generatedAt": "2026-12-06T12:08:02.498Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -59,7 +59,7 @@
     },
     {
       "fullName": "shadcn-ui/ui",
-      "commit": "28ec0d7ad085fac9a03605318684cc8faa29917b",
+      "commit": "e4734c7c1a09272e5fad0713cee2b35979eedad4",
       "mode": "api",
       "tarballBytes": 0,
       "skills": 2,
@@ -67,9 +67,9 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "0d418bb0eb2a9b581670bd6ac69f1d0d5e237554",
+      "commit": "f5457eab66a1f086deb6a0052bad0df7003a9b96",
       "mode": "tarball",
-      "tarballBytes": 5435406,
+      "tarballBytes": 5459610,
       "skills": 1,
       "treeTruncated": false
     },
