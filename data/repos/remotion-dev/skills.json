@@ -5,13 +5,13 @@
     "repo": "skills",
     "fullName": "remotion-dev/skills",
     "url": "https://github.com/remotion-dev/skills",
-    "stars": 8866,
+    "stars": 8923,
     "licenseSpdx": null,
     "licenseStatus": "unknown",
     "defaultBranch": "main",
-    "headCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+    "headCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
     "archived": false,
-    "pushedAt": "2026-12-02T13:16:39Z"
+    "pushedAt": "2026-12-07T10:56:44Z"
   },
   "skills": [
     {
@@ -27,23 +27,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "00420de90ae05912b49f9582c8254c2b2db0202495dd5633c0f8e49858a4dcc6",
-        "bundleHash": "1cd2a9739bb434e22d66231d9800aa59fe5db6f19295c60d9ea5a269e4697ee7",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "e5ca100fe59e22be63a8504c6dbf7952d5cce8fba4c6fa3eb3e105b3f31c6765",
+        "bundleHash": "50251a94d165178edef0268a90be6806bb3a7d45f5518e249f63feea09d1b961",
         "filesFetched": 80,
-        "filesSkipped": 9,
-        "bytesFetched": 270365
+        "filesSkipped": 10,
+        "bytesFetched": 270715
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 4770,
+          "size": 4787,
           "kind": "skill",
           "scanned": true
         },
@@ -198,13 +198,13 @@
         },
         {
           "path": "remotion-license/REFERENCE.md",
-          "size": 498,
+          "size": 2713,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-license/agents/openai.yaml",
-          "size": 300,
+          "size": 325,
           "kind": "reference",
           "scanned": true
         },
@@ -303,25 +303,13 @@
         },
         {
           "path": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "size": 12981,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "remotion-maps/techniques/mapbox/references/render-stability.md",
-          "size": 3639,
+          "size": 12993,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-maps/techniques/maplibre/TECHNIQUE.md",
-          "size": 13843,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "remotion-maps/techniques/maplibre/references/render-stability.md",
-          "size": 3639,
+          "size": 13855,
           "kind": "reference",
           "scanned": true
         },
@@ -529,10 +517,23 @@
           "size": 293,
           "kind": "reference",
           "scanned": true
+        },
+        {
+          "path": "remotion-markup/remotion-maps/assets/remotion-icon.svg",
+          "size": 1303,
+          "kind": "asset",
+          "scanned": false,
+          "skipReason": "binary/asset not parsed"
+        },
+        {
+          "path": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
+          "size": 4044,
+          "kind": "reference",
+          "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1193,
+        "bodyTokensEstimate": 1197,
         "fileCount": 80,
         "scriptCount": 5,
         "hasNetwork": true,
@@ -541,9 +542,9 @@
       "scan": {
         "status": "partial",
         "coverage": {
-          "filesScanned": 71,
-          "filesSkipped": 9,
-          "bytesScanned": 253532,
+          "filesScanned": 70,
+          "filesSkipped": 10,
+          "bytesScanned": 252579,
           "limitations": [
             "remotion-captions/assets/remotion-icon.svg: binary asset not parsed",
             "remotion-create/assets/remotion-icon.svg: binary asset not parsed",
@@ -554,6 +555,7 @@
             "remotion-maps/assets/remotion-icon.svg: binary asset not parsed",
             "remotion-maps/techniques/cesium/assets/sample-river.geojson: binary asset not parsed",
             "remotion-markup/assets/remotion-icon.svg: binary asset not parsed",
+            "remotion-markup/remotion-maps/assets/remotion-icon.svg: binary asset not parsed",
             "file list capped at 80; some files may be omitted"
           ]
         },
@@ -569,6 +571,11 @@
               },
               {
                 "file": "remotion-maps/techniques/cesium/TECHNIQUE.md",
+                "line": 15,
+                "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
+              },
+              {
+                "file": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
                 "line": 15,
                 "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
               }
@@ -659,9 +666,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "1cd2a9739bb434e22d66231d9800aa59fe5db6f19295c60d9ea5a269e4697ee7"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "50251a94d165178edef0268a90be6806bb3a7d45f5518e249f63feea09d1b961"
       },
       "review": {
         "status": "unreviewed",
@@ -692,8 +699,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -708,15 +715,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "9cc63130fb715f172ce0f0e9f73908daefcc0adf3a86043ecec3df02dda82372",
-        "bundleHash": "f1ed1e9e3601f5667dca68e7badb8fef167fde194552d18f2265986aef743e0d",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "04b16789eeb6e74418af19b2381ee5aa76f115a914a5f38458c211e4b089b245",
+        "bundleHash": "b1a1b234162b36f7d48cb7da3b8011e9c65845a4293d0312fdcbdfda6d3a7194",
         "filesFetched": 6,
         "filesSkipped": 0,
         "bytesFetched": 16408
@@ -810,9 +817,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "f1ed1e9e3601f5667dca68e7badb8fef167fde194552d18f2265986aef743e0d"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "b1a1b234162b36f7d48cb7da3b8011e9c65845a4293d0312fdcbdfda6d3a7194"
       },
       "review": {
         "status": "unreviewed",
@@ -842,8 +849,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -858,15 +865,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "5ec086017d64e87211c20e16000a114b361890e4e1e57202eb9a13e2be731e76",
-        "bundleHash": "44edfe543ccee1ef7ebda4a5098ed09246f477f3382017b5a403a74bbfc99aff",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "7ddacd4f6b3e8d20403d70fab6cf71993c4a57ea00a97f84c719d518577ae4c3",
+        "bundleHash": "86da078648b1b8c337213ffda75fe2f4cfb17ba168cd76a60a026e026807e4a8",
         "filesFetched": 5,
         "filesSkipped": 0,
         "bytesFetched": 5570
@@ -951,9 +958,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "44edfe543ccee1ef7ebda4a5098ed09246f477f3382017b5a403a74bbfc99aff"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "86da078648b1b8c337213ffda75fe2f4cfb17ba168cd76a60a026e026807e4a8"
       },
       "review": {
         "status": "unreviewed",
@@ -983,8 +990,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -999,15 +1006,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "08b5e7e585be853709b2c23cafa20738d48a26bb65f1d93406f99366ba057da7",
-        "bundleHash": "717dc538d19ee8006a42376c07c601ea6679048b095340b8760200c90f3de7dc",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "a6b5e4d744e2a90fa7c923b95e32f6e601d0b30d41f99b4c58c8ba08765a9e99",
+        "bundleHash": "ae767c4a922376e176d1286c8ce7e407155fcc0d00389abbc602fffd314b6f76",
         "filesFetched": 3,
         "filesSkipped": 0,
         "bytesFetched": 2984
@@ -1068,9 +1075,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "717dc538d19ee8006a42376c07c601ea6679048b095340b8760200c90f3de7dc"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "ae767c4a922376e176d1286c8ce7e407155fcc0d00389abbc602fffd314b6f76"
       },
       "review": {
         "status": "unreviewed",
@@ -1104,8 +1111,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -1120,15 +1127,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "8effd096946dd48778385fcd5a0a8da42c69ff5cc2de3421e2f650ae3fca5031",
-        "bundleHash": "2bcbe1e12509a4566936bb81da5291006e844c815cb5ae2d77078ee9638c4b8f",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "ec841ae440444be35b6b27a3bb85fc36bc44adaa8c4978a1090391459e862ba2",
+        "bundleHash": "295935737ece5be57e9374a47c2c5cea0516ea6bbba63e07f62afcbccdaacaf1",
         "filesFetched": 3,
         "filesSkipped": 0,
         "bytesFetched": 7031
@@ -1189,9 +1196,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "2bcbe1e12509a4566936bb81da5291006e844c815cb5ae2d77078ee9638c4b8f"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "295935737ece5be57e9374a47c2c5cea0516ea6bbba63e07f62afcbccdaacaf1"
       },
       "review": {
         "status": "unreviewed",
@@ -1224,8 +1231,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-25T13:07:36.123Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -1240,15 +1247,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "10ae4d5b185941b087631e380533de56b7a72fa97c91fceedca8f4c8d26cf4ec",
-        "bundleHash": "6a2316946819b2f51fa454da5079651d9a14361f2ec5605e37e07d7aab31a170",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "97796fd64a2aadba421f93cca89fd9d4a60296b76ae34bba9eb4026b5d32e6c7",
+        "bundleHash": "6889c0f16a351cec5268cd567fde5eb2a5c4646995c183f94fe3ab3e1d65eb8d",
         "filesFetched": 5,
         "filesSkipped": 0,
         "bytesFetched": 24197
@@ -1321,9 +1328,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "6a2316946819b2f51fa454da5079651d9a14361f2ec5605e37e07d7aab31a170"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "6889c0f16a351cec5268cd567fde5eb2a5c4646995c183f94fe3ab3e1d65eb8d"
       },
       "review": {
         "status": "unreviewed",
@@ -1356,15 +1363,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
       "path": "skills/remotion-license/SKILL.md",
       "slug": "remotion-license",
       "name": "remotion-license",
-      "description": "Find Remotion license information, FAQs, terms, and where to buy a license.",
+      "description": "Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations.",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1372,29 +1379,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "20e8aa91d60b0726c89ebcae45c7a1304f96a0bf93292515259df72512c21471",
-        "bundleHash": "0b0b9f07711d63686d8d5d72e447c1b8cc889b861da0c88d42b88ffeec252d23",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "40c4c9216507f302fd6571013355df625d9a3fa7f16465f8679be45ee24af41c",
+        "bundleHash": "b7a95164d83eae98db83656e53f413358adc820def9a1bd27c3acee5d1f8d941",
         "filesFetched": 3,
         "filesSkipped": 0,
-        "bytesFetched": 2101
+        "bytesFetched": 4341
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 498,
+          "size": 2713,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 300,
+          "size": 325,
           "kind": "reference",
           "scanned": true
         },
@@ -1406,7 +1413,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 125,
+        "bodyTokensEstimate": 679,
         "fileCount": 3,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1417,7 +1424,7 @@
         "coverage": {
           "filesScanned": 3,
           "filesSkipped": 0,
-          "bytesScanned": 2101,
+          "bytesScanned": 4341,
           "limitations": []
         },
         "flags": [
@@ -1428,7 +1435,7 @@
               {
                 "file": "SKILL.md",
                 "line": 11,
-                "excerpt": "censing, read the relevant resource: - [License](https://www.remotion.dev/docs/license.md) - [License FAQ](https://www.remotion.dev/docs/"
+                "excerpt": "censing, read the relevant resource. - [License](https://www.remotion.dev/docs/license.md) - [License FAQ](https://www.remotion.dev/docs/"
               },
               {
                 "file": "assets/remotion-icon.svg",
@@ -1441,9 +1448,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "0b0b9f07711d63686d8d5d72e447c1b8cc889b861da0c88d42b88ffeec252d23"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "b7a95164d83eae98db83656e53f413358adc820def9a1bd27c3acee5d1f8d941"
       },
       "review": {
         "status": "unreviewed",
@@ -1473,8 +1480,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -1489,18 +1496,18 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "158b9b7f7857fb1f7b76cb0d9a9c9d8afc827237800a25c6c8da5098ddce0f16",
-        "bundleHash": "aec0951d3b516c2f5f1d6ec20961bac354e5ab18ba8ab1c7b673e95f5c12aa39",
-        "filesFetched": 23,
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "6bf7b8825c81f86c73dee4bcfefd35b75eddf3a81cd40ab10067d9da115572d0",
+        "bundleHash": "bd46a760df54e38172ecc35e146c207a431a52542e1a0d800b5045950a520120",
+        "filesFetched": 21,
         "filesSkipped": 1,
-        "bytesFetched": 106773
+        "bytesFetched": 99519
       },
       "files": [
         {
@@ -1590,25 +1597,13 @@
         },
         {
           "path": "techniques/mapbox/TECHNIQUE.md",
-          "size": 12981,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "techniques/mapbox/references/render-stability.md",
-          "size": 3639,
+          "size": 12993,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "techniques/maplibre/TECHNIQUE.md",
-          "size": 13843,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "techniques/maplibre/references/render-stability.md",
-          "size": 3639,
+          "size": 13855,
           "kind": "reference",
           "scanned": true
         },
@@ -1645,7 +1640,7 @@
       ],
       "metrics": {
         "bodyTokensEstimate": 258,
-        "fileCount": 23,
+        "fileCount": 21,
         "scriptCount": 5,
         "hasNetwork": true,
         "hasCredentialPatterns": true
@@ -1653,9 +1648,9 @@
       "scan": {
         "status": "partial",
         "coverage": {
-          "filesScanned": 22,
+          "filesScanned": 20,
           "filesSkipped": 1,
-          "bytesScanned": 100364,
+          "bytesScanned": 93110,
           "limitations": [
             "techniques/cesium/assets/sample-river.geojson: binary asset not parsed"
           ]
@@ -1757,9 +1752,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "aec0951d3b516c2f5f1d6ec20961bac354e5ab18ba8ab1c7b673e95f5c12aa39"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "bd46a760df54e38172ecc35e146c207a431a52542e1a0d800b5045950a520120"
       },
       "review": {
         "status": "unreviewed",
@@ -1789,8 +1784,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -1805,18 +1800,18 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "4655159f71b71e910b21b155763fa3084921a32229efa12efffacae15471e1f4",
-        "bundleHash": "b4a62ea117b47dd48b8402bedd1547912b64f293fc8c27260cb5793cf94c094d",
-        "filesFetched": 59,
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "3e492254e6114d954faf14d65e08e86088f7bf29952241fbfff84543e32ae67d",
+        "bundleHash": "3668d351e3f45675cda7acb3209b6270bca46ad917d3c39b654d0b26530d9ca3",
+        "filesFetched": 57,
         "filesSkipped": 2,
-        "bytesFetched": 237012
+        "bytesFetched": 229758
       },
       "files": [
         {
@@ -2069,25 +2064,13 @@
         },
         {
           "path": "remotion-maps/techniques/mapbox/TECHNIQUE.md",
-          "size": 12981,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "remotion-maps/techniques/mapbox/references/render-stability.md",
-          "size": 3639,
+          "size": 12993,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-maps/techniques/maplibre/TECHNIQUE.md",
-          "size": 13843,
-          "kind": "reference",
-          "scanned": true
-        },
-        {
-          "path": "remotion-maps/techniques/maplibre/references/render-stability.md",
-          "size": 3639,
+          "size": 13855,
           "kind": "reference",
           "scanned": true
         },
@@ -2178,7 +2161,7 @@
       ],
       "metrics": {
         "bodyTokensEstimate": 3441,
-        "fileCount": 59,
+        "fileCount": 57,
         "scriptCount": 5,
         "hasNetwork": true,
         "hasCredentialPatterns": true
@@ -2186,9 +2169,9 @@
       "scan": {
         "status": "partial",
         "coverage": {
-          "filesScanned": 57,
+          "filesScanned": 55,
           "filesSkipped": 2,
-          "bytesScanned": 229300,
+          "bytesScanned": 222046,
           "limitations": [
             "remotion-maps/assets/remotion-icon.svg: binary asset not parsed",
             "remotion-maps/techniques/cesium/assets/sample-river.geojson: binary asset not parsed"
@@ -2291,9 +2274,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "b4a62ea117b47dd48b8402bedd1547912b64f293fc8c27260cb5793cf94c094d"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "3668d351e3f45675cda7acb3209b6270bca46ad917d3c39b654d0b26530d9ca3"
       },
       "review": {
         "status": "unreviewed",
@@ -2322,8 +2305,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -2338,15 +2321,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "686cd520da49095f04904fb951014c0c8c175f7c09ae9fd781f68e7331baf9ab",
-        "bundleHash": "4f05b6d6399c54b6bc80e928752ac0d6290149bf89a0786c063e78a0961c66db",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "64d988e0ae63e897ae3c128ee82b9c65a26f2d220b6fd75a0e624b243772f659",
+        "bundleHash": "66bd62219c014fbfb8565b35d55c3c47a61f4faf0f2525868e0885207cbcc500",
         "filesFetched": 6,
         "filesSkipped": 0,
         "bytesFetched": 7098
@@ -2440,9 +2423,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "4f05b6d6399c54b6bc80e928752ac0d6290149bf89a0786c063e78a0961c66db"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "66bd62219c014fbfb8565b35d55c3c47a61f4faf0f2525868e0885207cbcc500"
       },
       "review": {
         "status": "unreviewed",
@@ -2472,8 +2455,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -2488,15 +2471,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "9ffcdc99fda26a60815cf85fa1d97ebabeb3a735a4d90e32cfe61cda0f237e21",
-        "bundleHash": "03fdcfb8fa8fda61ff18db6d74ea0f90781a4b3d4e07a11bae068c187e82f15f",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "22ebba4643e55a3b7712304ba8588e21dbd659c674a2c0af29f122d80b3fd7ef",
+        "bundleHash": "04fd4324f8a82a6ae710fd3ec9c1df683c3700d8e1eb5f22961671e5d8d3678a",
         "filesFetched": 5,
         "filesSkipped": 0,
         "bytesFetched": 26655
@@ -2581,9 +2564,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "03fdcfb8fa8fda61ff18db6d74ea0f90781a4b3d4e07a11bae068c187e82f15f"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "04fd4324f8a82a6ae710fd3ec9c1df683c3700d8e1eb5f22961671e5d8d3678a"
       },
       "review": {
         "status": "unreviewed",
@@ -2613,8 +2596,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -2629,15 +2612,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "cb3f7a676ec88504fb93de659327d8df0b38ff7793bb150b87c8c6ec45b7b270",
-        "bundleHash": "c755be108ded2dbd55a554cad71bed2d81f8cf49174d12defd5f2c6d37a7b247",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "b18b1896ae306d2fc79e26d2343f6805ab0dd2bfdb53f6a8a1315da136a1b356",
+        "bundleHash": "9be9abd3996ce685cd1001b83e866a5b2edb1d40ac66d6cbe1250eff2729a38e",
         "filesFetched": 6,
         "filesSkipped": 0,
         "bytesFetched": 8727
@@ -2743,9 +2726,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "c755be108ded2dbd55a554cad71bed2d81f8cf49174d12defd5f2c6d37a7b247"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "9be9abd3996ce685cd1001b83e866a5b2edb1d40ac66d6cbe1250eff2729a38e"
       },
       "review": {
         "status": "unreviewed",
@@ -2775,8 +2758,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -2791,15 +2774,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "b18cc1f14b8f5abd89420cf9eee888f8d64c397cb7a85f6387caa1979d38a3f5",
-        "bundleHash": "8569f1ca2fd9504f6bdcc05f2797f87f63822b218367839d2ad258162fb8afa3",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "6ba810ec7d438aaecad904275b2c3c516a09b1547604017b43ac9563578951a4",
+        "bundleHash": "48017c718b5a1973fd0db4e727816f49535a8e36e3599efc73d8e6f9784fe51c",
         "filesFetched": 3,
         "filesSkipped": 0,
         "bytesFetched": 3077
@@ -2855,9 +2838,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "8569f1ca2fd9504f6bdcc05f2797f87f63822b218367839d2ad258162fb8afa3"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "48017c718b5a1973fd0db4e727816f49535a8e36e3599efc73d8e6f9784fe51c"
       },
       "review": {
         "status": "unreviewed",
@@ -2887,8 +2870,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     },
     {
@@ -2903,15 +2886,15 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "latestCommitAt": "2026-11-30T15:04:41Z",
-        "latestTreeSha": "fa768d7964699e5f249bb874ca9c295d13902f8e"
+        "latestCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "latestCommitAt": "2026-12-07T10:56:42Z",
+        "latestTreeSha": "03c34a8bb8bc42fc311820c0ea262c659d56efd2"
       },
       "snapshot": {
-        "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "syncedAt": "2026-12-06T12:08:08.649Z",
-        "skillMdHash": "d6950c0d6de50f0defc5cfb3876079828c5235a99626fbeafa35570562d16858",
-        "bundleHash": "58804e019d4b42fa0bbf9ac52002a95b28564dc6a71b4841654cef828d14fe23",
+        "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "syncedAt": "2026-12-07T13:44:11.555Z",
+        "skillMdHash": "a2b98c0fd13e989347c2c0c82b8fbef8b6fa7a0d772bd1b60e732700d6547d25",
+        "bundleHash": "0a909eea7bbf76b2c9d9c6906549637f6a847b874e9011cb69188cbcf0c0dfd4",
         "filesFetched": 3,
         "filesSkipped": 0,
         "bytesFetched": 3550
@@ -2972,9 +2955,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-06T12:08:08.649Z",
-        "scannedCommit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
-        "scannedBundleHash": "58804e019d4b42fa0bbf9ac52002a95b28564dc6a71b4841654cef828d14fe23"
+        "scannedAt": "2026-12-07T13:44:11.555Z",
+        "scannedCommit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+        "scannedBundleHash": "0a909eea7bbf76b2c9d9c6906549637f6a847b874e9011cb69188cbcf0c0dfd4"
       },
       "review": {
         "status": "unreviewed",
@@ -3004,8 +2987,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-06T12:08:08.649Z",
-        "upstreamUpdatedAt": "2026-12-02T13:16:39Z"
+        "lastSyncedAt": "2026-12-07T13:44:11.555Z",
+        "upstreamUpdatedAt": "2026-12-07T10:56:44Z"
       }
     }
   ]

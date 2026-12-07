@@ -546,10 +546,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-license": {
-    "zh": "查询 Remotion 的许可信息、FAQ、条款与购买方式。",
-    "source": "4d74950b003c63f6",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "回答 Remotion 许可问题，打开已配置许可证的结帐，并管理项目成员和邀请。",
+    "source": "138a579fcb6ea9b0",
+    "provider": "google",
+    "at": "2026-12-07T13:44:22.374Z"
   },
   "remotion-dev/skills/remotion-maps": {
     "zh": "Remotion 地图动画的实践知识。",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:08:02.498Z",
+  "generatedAt": "2026-12-07T13:44:03.217Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -19,9 +19,9 @@
     },
     {
       "fullName": "vercel-labs/skills",
-      "commit": "71e158fd4abf3aa2f1c9d51d06e83d74a1cfa862",
+      "commit": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
       "mode": "tarball",
-      "tarballBytes": 541140,
+      "tarballBytes": 588543,
       "skills": 1,
       "treeTruncated": false
     },
@@ -43,9 +43,9 @@
     },
     {
       "fullName": "remotion-dev/skills",
-      "commit": "10b5cd071dbddba63e0cf14f651a0dea529eae53",
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
       "mode": "tarball",
-      "tarballBytes": 285172,
+      "tarballBytes": 286818,
       "skills": 14,
       "treeTruncated": false
     },
@@ -75,9 +75,9 @@
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
       "mode": "tarball",
-      "tarballBytes": 287916,
+      "tarballBytes": 287598,
       "skills": 40,
       "treeTruncated": false
     }
@@ -89,8 +89,8 @@
     "complete": 105,
     "partial": 9,
     "criticalFlags": 0,
-    "translated": 0,
-    "translationPending": 0,
+    "translated": 1,
+    "translationPending": 1,
     "translationFailed": 0
   }
 }
