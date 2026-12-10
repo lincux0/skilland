@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:56:57.985Z",
+  "generatedAt": "2026-12-10T18:28:52.043Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -19,9 +19,9 @@
     },
     {
       "fullName": "vercel-labs/skills",
-      "commit": "b8bd9835b665fc434c9ed54247a5f320a4208707",
+      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
       "mode": "tarball",
-      "tarballBytes": 590955,
+      "tarballBytes": 642596,
       "skills": 1,
       "treeTruncated": false
     },
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "95bad4a1944efb5f38824f9a81ab0b4c27825be6",
+      "commit": "41afa9d2075f7e1bc14e39c6f9109366ae0bfd7e",
       "mode": "tarball",
-      "tarballBytes": 5657061,
+      "tarballBytes": 5739205,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
       "mode": "tarball",
-      "tarballBytes": 288274,
+      "tarballBytes": 288802,
       "skills": 40,
       "treeTruncated": false
     }
