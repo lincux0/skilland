@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:28:52.043Z",
+  "generatedAt": "2026-12-11T19:46:43.652Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -11,17 +11,17 @@
     },
     {
       "fullName": "vercel-labs/agent-skills",
-      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "mode": "tarball",
-      "tarballBytes": 836383,
+      "tarballBytes": 834942,
       "skills": 9,
       "treeTruncated": false
     },
     {
       "fullName": "vercel-labs/skills",
-      "commit": "2e23a462e251c5a93cb136196e6b01be07e3e748",
+      "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
       "mode": "tarball",
-      "tarballBytes": 642596,
+      "tarballBytes": 539248,
       "skills": 1,
       "treeTruncated": false
     },
@@ -51,9 +51,9 @@
     },
     {
       "fullName": "prisma/skills",
-      "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
+      "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
       "mode": "tarball",
-      "tarballBytes": 105033,
+      "tarballBytes": 106202,
       "skills": 11,
       "treeTruncated": false
     },
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "41afa9d2075f7e1bc14e39c6f9109366ae0bfd7e",
+      "commit": "773f26e7a8913fb424aee166bfe63a06c4a887b8",
       "mode": "tarball",
-      "tarballBytes": 5739205,
+      "tarballBytes": 5767473,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "mode": "tarball",
-      "tarballBytes": 288802,
+      "tarballBytes": 288819,
       "skills": 40,
       "treeTruncated": false
     }

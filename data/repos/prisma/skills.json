@@ -9,9 +9,9 @@
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+    "headCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
     "archived": false,
-    "pushedAt": "2026-12-09T17:50:15Z"
+    "pushedAt": "2026-12-11T11:08:31Z"
   },
   "skills": [
     {
@@ -32,18 +32,18 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "ad04e9a51c7338ebd1c823848808b90d4d38b2e4a55ffc49671e7d9477cec2dd",
-        "bundleHash": "3b98ae28b52b1dff9e167a294f81fb71869b401c039a3d9f257134c033cb2541",
+        "bundleHash": "bbd47331d3080a38727433970d14f67dceeb4368fbfe1c4b9b12e0762852f2ed",
         "filesFetched": 21,
         "filesSkipped": 0,
-        "bytesFetched": 50408
+        "bytesFetched": 50416
       },
       "files": [
         {
@@ -120,7 +120,7 @@
         },
         {
           "path": "references/mcp.md",
-          "size": 1236,
+          "size": 1247,
           "kind": "reference",
           "scanned": true
         },
@@ -150,7 +150,7 @@
         },
         {
           "path": "references/migrate-resolve.md",
-          "size": 1671,
+          "size": 1668,
           "kind": "reference",
           "scanned": true
         },
@@ -185,7 +185,7 @@
         "coverage": {
           "filesScanned": 21,
           "filesSkipped": 0,
-          "bytesScanned": 50408,
+          "bytesScanned": 50416,
           "limitations": []
         },
         "flags": [
@@ -218,12 +218,12 @@
               {
                 "file": "references/mcp.md",
                 "line": 38,
-                "excerpt": "ent. ## References - [Prisma CLI `mcp` command](https://docs.prisma.io/docs/cli/mcp) - [Prisma MCP Server](https://www.prisma.io/docs/ai"
+                "excerpt": "ent. ## References - [Prisma CLI `mcp` command](https://www.prisma.io/docs/ai/tools/mcp-server) - [Prisma MCP Server](https://www.prisma"
               },
               {
                 "file": "references/migrate-resolve.md",
                 "line": 56,
-                "excerpt": "se changes (rare). ## References - [Baselining](https://www.prisma.io/docs/guides/database/developing-with-prisma-migrate/baselining) -"
+                "excerpt": "se changes (rare). ## References - [Baselining](https://www.prisma.io/docs/orm/v7/prisma-migrate/workflows/baselining) - [Troubleshootin"
               },
               {
                 "file": "references/studio.md",
@@ -236,9 +236,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "3b98ae28b52b1dff9e167a294f81fb71869b401c039a3d9f257134c033cb2541"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "bbd47331d3080a38727433970d14f67dceeb4368fbfe1c4b9b12e0762852f2ed"
       },
       "review": {
         "status": "unreviewed",
@@ -268,8 +268,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -291,23 +291,23 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
-        "skillMdHash": "d033821313dc64b2b7dee120c6904b7d4457813e3b9c82d9584f7dee74baabe4",
-        "bundleHash": "d13644c7beeca144d808830bd4c2019fa6a9dc2de635c4096d2a16665041fab1",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
+        "skillMdHash": "ba094b64a1f27806cc1210b6c217dfc29bd744d7430960e214a82db79627160f",
+        "bundleHash": "e4977bba163e786f96041b3b9fa8ce206ec0f5b5ae5dcd34178637b925270099",
         "filesFetched": 9,
         "filesSkipped": 0,
-        "bytesFetched": 40178
+        "bytesFetched": 40187
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 6346,
+          "size": 6355,
           "kind": "skill",
           "scanned": true
         },
@@ -361,7 +361,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1587,
+        "bodyTokensEstimate": 1589,
         "fileCount": 9,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -372,7 +372,7 @@
         "coverage": {
           "filesScanned": 9,
           "filesSkipped": 0,
-          "bytesScanned": 40178,
+          "bytesScanned": 40187,
           "limitations": []
         },
         "flags": [
@@ -383,7 +383,7 @@
               {
                 "file": "SKILL.md",
                 "line": 210,
-                "excerpt": "| ## Resources - [Prisma Client API Reference](https://www.prisma.io/docs/orm/reference/prisma-client-reference) - [CRUD Operations](ht"
+                "excerpt": "| ## Resources - [Prisma Client API Reference](https://www.prisma.io/docs/orm/v7/reference/prisma-client-reference) - [CRUD Operations]"
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -391,9 +391,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "d13644c7beeca144d808830bd4c2019fa6a9dc2de635c4096d2a16665041fab1"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "e4977bba163e786f96041b3b9fa8ce206ec0f5b5ae5dcd34178637b925270099"
       },
       "review": {
         "status": "unreviewed",
@@ -426,8 +426,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -448,13 +448,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "c22850acd10955df858784189f02f8c41e90853d7c89c05aa2c9aecc8f38dffb",
         "bundleHash": "6be4aba8f6be5df360673e1f9a4678e56625a0b04329d69a34619dda11afd5bd",
         "filesFetched": 12,
@@ -640,8 +640,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "scannedBundleHash": "6be4aba8f6be5df360673e1f9a4678e56625a0b04329d69a34619dda11afd5bd"
       },
       "review": {
@@ -674,8 +674,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -697,13 +697,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "f1f95a5f596ad4260649a20e56cf77f1d24222b56ba6f7b12b24ec6e5ac39477",
         "bundleHash": "db4441a3adcf7e632ee20b770c2ab247d4ea4b650bbad9e211c350bb427540f4",
         "filesFetched": 1,
@@ -749,8 +749,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "scannedBundleHash": "db4441a3adcf7e632ee20b770c2ab247d4ea4b650bbad9e211c350bb427540f4"
       },
       "review": {
@@ -786,8 +786,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -808,13 +808,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "cb8f4127acb259a1827140ee6201ed46f872021254902a86d5fadcd6d2b8a409",
         "bundleHash": "412b59158932dcfd9349fdd51d6c3c617d7a2219494de560e05ecea1bbc53643",
         "filesFetched": 1,
@@ -860,8 +860,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "scannedBundleHash": "412b59158932dcfd9349fdd51d6c3c617d7a2219494de560e05ecea1bbc53643"
       },
       "review": {
@@ -891,8 +891,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -913,18 +913,18 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "6f4b25ef8c7a703447d8388edc87889d45ca9aba8a0d0e87c7f81f71b986ed50",
-        "bundleHash": "2293aa7d37d778ed29eb0f2d3a11e7bb96ea775d1257468ac190061bfdd88b59",
+        "bundleHash": "4fa6b12fc01d851e0db8fbb247b6256ed198b9776a6db6abe38ec0c3b7a81ea6",
         "filesFetched": 6,
         "filesSkipped": 0,
-        "bytesFetched": 25426
+        "bytesFetched": 25471
       },
       "files": [
         {
@@ -935,31 +935,31 @@
         },
         {
           "path": "references/client-api-mapping.md",
-          "size": 4161,
+          "size": 4173,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/decision-stay-or-migrate.md",
-          "size": 4112,
+          "size": 4121,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/migrations-mapping.md",
-          "size": 3628,
+          "size": 3634,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/schema-contract-mapping.md",
-          "size": 4396,
+          "size": 4411,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/verify-cutover-checklist.md",
-          "size": 3285,
+          "size": 3288,
           "kind": "reference",
           "scanned": true
         }
@@ -976,7 +976,7 @@
         "coverage": {
           "filesScanned": 6,
           "filesSkipped": 0,
-          "bytesScanned": 25426,
+          "bytesScanned": 25471,
           "limitations": []
         },
         "flags": [
@@ -1009,7 +1009,7 @@
               {
                 "file": "references/client-api-mapping.md",
                 "line": 26,
-                "excerpt": "Raw(...)`, `<model>.aggregateRaw(...)` ([v6 docs](https://www.prisma.io/docs/orm/prisma-client/using-raw-sql/raw-queries#findraw)) | `db.r"
+                "excerpt": "Raw(...)`, `<model>.aggregateRaw(...)` ([v6 docs](https://www.prisma.io/docs/orm/v6/prisma-client/using-raw-sql/raw-queries#findraw)) | `d"
               },
               {
                 "file": "references/decision-stay-or-migrate.md",
@@ -1019,17 +1019,17 @@
               {
                 "file": "references/migrations-mapping.md",
                 "line": 19,
-                "excerpt": "nternal schemas\" ([no support for Prisma Migrate](https://www.prisma.io/docs/orm/overview/databases/mongodb#no-support-for-prisma-migrate)"
+                "excerpt": "nternal schemas\" ([no support for Prisma Migrate](https://www.prisma.io/docs/orm/v6/overview/databases/mongodb#no-support-for-prisma-migra"
               },
               {
                 "file": "references/schema-contract-mapping.md",
                 "line": 30,
-                "excerpt": "ider = \"mongodb\" }` + `url = env(...)` ([v6 docs](https://www.prisma.io/docs/orm/overview/databases/mongodb#example)) | No provider in the"
+                "excerpt": "ider = \"mongodb\" }` + `url = env(...)` ([v6 docs](https://www.prisma.io/docs/orm/v6/overview/databases/mongodb#example)) | No provider in"
               },
               {
                 "file": "references/verify-cutover-checklist.md",
                 "line": 59,
-                "excerpt": "d`). ## References - [v6 MongoDB documentation](https://www.prisma.io/docs/orm/overview/databases/mongodb) - [Prisma ORM 6 to 8 (MongoDB"
+                "excerpt": "d`). ## References - [v6 MongoDB documentation](https://www.prisma.io/docs/orm/v6/overview/databases/mongodb) - [Prisma ORM 6 to 8 (Mong"
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -1037,9 +1037,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "2293aa7d37d778ed29eb0f2d3a11e7bb96ea775d1257468ac190061bfdd88b59"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "4fa6b12fc01d851e0db8fbb247b6256ed198b9776a6db6abe38ec0c3b7a81ea6"
       },
       "review": {
         "status": "unreviewed",
@@ -1068,8 +1068,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -1090,18 +1090,18 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "3acca3eded99f793ad72ad10e269a766b37315cbdb35e210be66a889b64bb9ec",
-        "bundleHash": "3c541ccb39860351a6ac3e36173b90c56eef6eda52c43a254de0025b1b644d38",
+        "bundleHash": "e22a84f78a50d867fdab18b565a1cc9f15fec21dc94cc2d01bf9a6fd8b418ad4",
         "filesFetched": 9,
         "filesSkipped": 0,
-        "bytesFetched": 28782
+        "bytesFetched": 28787
       },
       "files": [
         {
@@ -1124,13 +1124,13 @@
         },
         {
           "path": "references/v7-cockroachdb.md",
-          "size": 2181,
+          "size": 2165,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/v7-mysql.md",
-          "size": 3581,
+          "size": 3602,
           "kind": "reference",
           "scanned": true
         },
@@ -1171,7 +1171,7 @@
         "coverage": {
           "filesScanned": 9,
           "filesSkipped": 0,
-          "bytesScanned": 28782,
+          "bytesScanned": 28787,
           "limitations": []
         },
         "flags": [
@@ -1289,9 +1289,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "3c541ccb39860351a6ac3e36173b90c56eef6eda52c43a254de0025b1b644d38"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "e22a84f78a50d867fdab18b565a1cc9f15fec21dc94cc2d01bf9a6fd8b418ad4"
       },
       "review": {
         "status": "unreviewed",
@@ -1320,8 +1320,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -1342,18 +1342,18 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "cf616b449d5fabf69ffecf151d92ab41aaa429b4bd52c4323029db88eff644d6",
-        "bundleHash": "55016f770063e24e923356dd4339b339b31da8e4a15d8f9db91ad6534e80f457",
+        "bundleHash": "1d14194fc9bd419da22cb3d516ed45fc886c5291a8d67a8d166f9f90112eb44c",
         "filesFetched": 4,
         "filesSkipped": 0,
-        "bytesFetched": 23339
+        "bytesFetched": 23311
       },
       "files": [
         {
@@ -1364,7 +1364,7 @@
         },
         {
           "path": "references/operations.md",
-          "size": 1759,
+          "size": 1731,
           "kind": "reference",
           "scanned": true
         },
@@ -1393,7 +1393,7 @@
         "coverage": {
           "filesScanned": 4,
           "filesSkipped": 0,
-          "bytesScanned": 23339,
+          "bytesScanned": 23311,
           "limitations": []
         },
         "flags": [
@@ -1454,9 +1454,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "55016f770063e24e923356dd4339b339b31da8e4a15d8f9db91ad6534e80f457"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "1d14194fc9bd419da22cb3d516ed45fc886c5291a8d67a8d166f9f90112eb44c"
       },
       "review": {
         "status": "unreviewed",
@@ -1488,8 +1488,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -1510,13 +1510,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "4ecb78c25e7fd42663b81f9b6c7ce0b194c096d58a3f1880c08d8094db621d5b",
         "bundleHash": "4e324547c6b6dd55c59382a698e4ed31e0ab7d9ce48446cb11e8fbd93fb5f3a7",
         "filesFetched": 4,
@@ -1595,8 +1595,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "scannedBundleHash": "4e324547c6b6dd55c59382a698e4ed31e0ab7d9ce48446cb11e8fbd93fb5f3a7"
       },
       "review": {
@@ -1629,8 +1629,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -1651,13 +1651,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
         "skillMdHash": "f8d565a1bc2f598ccfce6b0f9e9adcb3450ad65639e3e969a1e0d03e2d349c82",
         "bundleHash": "ebda673015a94aadb71b7e19ae4e8fd7820baf03590f60f5bb2a4f92be32b112",
         "filesFetched": 1,
@@ -1703,8 +1703,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
         "scannedBundleHash": "ebda673015a94aadb71b7e19ae4e8fd7820baf03590f60f5bb2a4f92be32b112"
       },
       "review": {
@@ -1735,8 +1735,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     },
     {
@@ -1757,23 +1757,23 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "latestCommitAt": "2026-12-02T15:48:23Z",
-        "latestTreeSha": "5d061106034f97bbee8e3b12eb506f75d149336a"
+        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "latestCommitAt": "2026-12-11T11:08:31Z",
+        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
       },
       "snapshot": {
-        "commit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "syncedAt": "2026-12-10T18:29:01.647Z",
-        "skillMdHash": "03d79d99b6132b97b5b3b9d8158e40933fbb9a6d23708dc9539faeb64e09c8ff",
-        "bundleHash": "4e8a19cf05d4f9eb9b699a8e09f83c4634f56299f13026d810b528b8df20bde5",
+        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "syncedAt": "2026-12-11T19:46:52.348Z",
+        "skillMdHash": "af25c4df848d751bb5d22aff3a9e933b296e858359a99d1a6718aed2ef4ce827",
+        "bundleHash": "5149baf6ff47faa27c22924a4e715e64093160a1e019a31b77be5c71662a5cb7",
         "filesFetched": 8,
         "filesSkipped": 0,
-        "bytesFetched": 36056
+        "bytesFetched": 36067
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 8072,
+          "size": 8083,
           "kind": "skill",
           "scanned": true
         },
@@ -1821,7 +1821,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 2018,
+        "bodyTokensEstimate": 2021,
         "fileCount": 8,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1832,7 +1832,7 @@
         "coverage": {
           "filesScanned": 8,
           "filesSkipped": 0,
-          "bytesScanned": 36056,
+          "bytesScanned": 36067,
           "limitations": []
         },
         "flags": [
@@ -1907,7 +1907,7 @@
               {
                 "file": "SKILL.md",
                 "line": 253,
-                "excerpt": "eded ## Resources - [Official v7 Upgrade Guide](https://www.prisma.io/docs/orm/more/upgrades/to-v7) - [Driver Adapters Documentation](ht"
+                "excerpt": "eded ## Resources - [Official v7 Upgrade Guide](https://www.prisma.io/docs/guides/upgrade-prisma-orm/v7) - [Driver Adapters Documentatio"
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -1915,9 +1915,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-10T18:29:01.647Z",
-        "scannedCommit": "8bc720f16102b3acce16e789c027f19b26492e87",
-        "scannedBundleHash": "4e8a19cf05d4f9eb9b699a8e09f83c4634f56299f13026d810b528b8df20bde5"
+        "scannedAt": "2026-12-11T19:46:52.348Z",
+        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedBundleHash": "5149baf6ff47faa27c22924a4e715e64093160a1e019a31b77be5c71662a5cb7"
       },
       "review": {
         "status": "unreviewed",
@@ -1946,8 +1946,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-10T18:29:01.647Z",
-        "upstreamUpdatedAt": "2026-12-09T17:50:15Z"
+        "lastSyncedAt": "2026-12-11T19:46:52.348Z",
+        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
       }
     }
   ]
