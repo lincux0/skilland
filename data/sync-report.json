@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T19:46:43.652Z",
+  "generatedAt": "2026-12-12T18:28:28.857Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -27,9 +27,9 @@
     },
     {
       "fullName": "obra/superpowers",
-      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
       "mode": "tarball",
-      "tarballBytes": 542860,
+      "tarballBytes": 585995,
       "skills": 15,
       "treeTruncated": false
     },
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "773f26e7a8913fb424aee166bfe63a06c4a887b8",
+      "commit": "8e9f220d597179f9176e1b0c99f569fd2ef40f8e",
       "mode": "tarball",
-      "tarballBytes": 5767473,
+      "tarballBytes": 5797767,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
       "mode": "tarball",
-      "tarballBytes": 288819,
+      "tarballBytes": 288943,
       "skills": 40,
       "treeTruncated": false
     }
