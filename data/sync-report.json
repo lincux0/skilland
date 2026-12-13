@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T18:28:28.857Z",
+  "generatedAt": "2026-12-13T17:56:58.292Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -75,9 +75,9 @@
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "8497ce434abe59d36dc159ef47d46b4f84912c4f",
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
       "mode": "tarball",
-      "tarballBytes": 288943,
+      "tarballBytes": 289174,
       "skills": 40,
       "treeTruncated": false
     }
