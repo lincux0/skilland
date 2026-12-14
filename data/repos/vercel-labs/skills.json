@@ -5,13 +5,13 @@
     "repo": "skills",
     "fullName": "vercel-labs/skills",
     "url": "https://github.com/vercel-labs/skills",
-    "stars": 43522,
+    "stars": 43673,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+    "headCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
     "archived": false,
-    "pushedAt": "2026-12-11T04:30:39Z"
+    "pushedAt": "2026-12-14T05:31:53Z"
   },
   "skills": [
     {
@@ -27,13 +27,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
-        "latestCommitAt": "2026-12-11T04:30:39Z",
-        "latestTreeSha": "b447f7e2ac5bf2a2ec1dd6697e3c80cbfb789dd3"
+        "latestCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+        "latestCommitAt": "2026-12-14T05:31:48Z",
+        "latestTreeSha": "c012be2a00f68d5957fe664a6793777390244c1f"
       },
       "snapshot": {
-        "commit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
-        "syncedAt": "2026-12-13T17:57:01.855Z",
+        "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+        "syncedAt": "2026-12-14T19:32:34.688Z",
         "skillMdHash": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
         "bundleHash": "135a7616b6704a25d129d5b6e095b83dc1c591dd3cbb5ebcfd343d45fecc947c",
         "filesFetched": 1,
@@ -79,8 +79,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-13T17:57:01.855Z",
-        "scannedCommit": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+        "scannedAt": "2026-12-14T19:32:34.688Z",
+        "scannedCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
         "scannedBundleHash": "135a7616b6704a25d129d5b6e095b83dc1c591dd3cbb5ebcfd343d45fecc947c"
       },
       "review": {
@@ -114,8 +114,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-13T17:57:01.855Z",
-        "upstreamUpdatedAt": "2026-12-11T04:30:39Z"
+        "lastSyncedAt": "2026-12-14T19:32:34.688Z",
+        "upstreamUpdatedAt": "2026-12-14T05:31:53Z"
       }
     }
   ]

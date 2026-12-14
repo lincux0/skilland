@@ -546,10 +546,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-license": {
-    "zh": "回答 Remotion 许可问题，打开已配置许可证的结帐，并管理项目成员和邀请。",
-    "source": "138a579fcb6ea9b0",
+    "zh": "回答 Remotion 许可问题、创建用于签出的项目、打开已配置许可证的签出以及管理项目成员和邀请。",
+    "source": "9cf974ff332a1d47",
     "provider": "google",
-    "at": "2026-12-07T13:44:22.374Z"
+    "at": "2026-12-14T19:32:50.735Z"
   },
   "remotion-dev/skills/remotion-maps": {
     "zh": "Remotion 地图动画的实践知识。",
