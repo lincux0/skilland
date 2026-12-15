@@ -5,20 +5,20 @@
     "repo": "skills",
     "fullName": "vercel-labs/skills",
     "url": "https://github.com/vercel-labs/skills",
-    "stars": 43673,
+    "stars": 43821,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+    "headCommit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
     "archived": false,
-    "pushedAt": "2026-12-14T05:31:53Z"
+    "pushedAt": "2026-12-15T22:09:32Z"
   },
   "skills": [
     {
       "path": "skills/find-skills/SKILL.md",
       "slug": "find-skills",
       "name": "find-skills",
-      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+      "description": "Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.",
       "descriptionZh": "从命令行搜索开放 Agent Skills 生态并安装匹配的 skill。",
       "frontmatter": {},
       "license": {
@@ -27,29 +27,29 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
-        "latestCommitAt": "2026-12-14T05:31:48Z",
-        "latestTreeSha": "c012be2a00f68d5957fe664a6793777390244c1f"
+        "latestCommit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+        "latestCommitAt": "2026-12-15T03:26:09Z",
+        "latestTreeSha": "65956bab55c6a66ba0bae9ebf7b8816fb1d79897"
       },
       "snapshot": {
-        "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
-        "syncedAt": "2026-12-14T19:32:34.688Z",
-        "skillMdHash": "c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f",
-        "bundleHash": "135a7616b6704a25d129d5b6e095b83dc1c591dd3cbb5ebcfd343d45fecc947c",
+        "commit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+        "syncedAt": "2026-12-15T23:22:35.710Z",
+        "skillMdHash": "602c4d6e1598330ed4bb24324d9b3cbadc022bbf4accdb24bd3f6cfcc5d59bf0",
+        "bundleHash": "93783c950f5338a4e1ce5529490d5df4c69b9a2a569b7b03ae09b74e3d3bf836",
         "filesFetched": 1,
         "filesSkipped": 0,
-        "bytesFetched": 5472
+        "bytesFetched": 5314
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 5472,
+          "size": 5314,
           "kind": "skill",
           "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1368,
+        "bodyTokensEstimate": 1329,
         "fileCount": 1,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -60,7 +60,7 @@
         "coverage": {
           "filesScanned": 1,
           "filesSkipped": 0,
-          "bytesScanned": 5472,
+          "bytesScanned": 5314,
           "limitations": []
         },
         "flags": [
@@ -70,7 +70,7 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 31,
+                "line": 30,
                 "excerpt": "pdate all installed skills **Browse skills at:** https://skills.sh/ ## How to Help Users Find Skills ### Step 1: Understand What They N"
               }
             ],
@@ -79,9 +79,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:34.688Z",
-        "scannedCommit": "5a6667828c196eb777dd1dc55189464b6f08a333",
-        "scannedBundleHash": "135a7616b6704a25d129d5b6e095b83dc1c591dd3cbb5ebcfd343d45fecc947c"
+        "scannedAt": "2026-12-15T23:22:35.710Z",
+        "scannedCommit": "589a5553fa12fdb489a2b551c3a289f4db7ad4c4",
+        "scannedBundleHash": "93783c950f5338a4e1ce5529490d5df4c69b9a2a569b7b03ae09b74e3d3bf836"
       },
       "review": {
         "status": "unreviewed",
@@ -114,8 +114,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-14T19:32:34.688Z",
-        "upstreamUpdatedAt": "2026-12-14T05:31:53Z"
+        "lastSyncedAt": "2026-12-15T23:22:35.710Z",
+        "upstreamUpdatedAt": "2026-12-15T22:09:32Z"
       }
     }
   ]

@@ -5,13 +5,13 @@
     "repo": "skills",
     "fullName": "prisma/skills",
     "url": "https://github.com/prisma/skills",
-    "stars": 86,
+    "stars": 87,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+    "headCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
     "archived": false,
-    "pushedAt": "2026-12-11T11:08:31Z"
+    "pushedAt": "2026-12-15T08:35:25Z"
   },
   "skills": [
     {
@@ -32,13 +32,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "ad04e9a51c7338ebd1c823848808b90d4d38b2e4a55ffc49671e7d9477cec2dd",
         "bundleHash": "bbd47331d3080a38727433970d14f67dceeb4368fbfe1c4b9b12e0762852f2ed",
         "filesFetched": 21,
@@ -236,8 +236,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "bbd47331d3080a38727433970d14f67dceeb4368fbfe1c4b9b12e0762852f2ed"
       },
       "review": {
@@ -268,8 +268,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -291,13 +291,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "ba094b64a1f27806cc1210b6c217dfc29bd744d7430960e214a82db79627160f",
         "bundleHash": "e4977bba163e786f96041b3b9fa8ce206ec0f5b5ae5dcd34178637b925270099",
         "filesFetched": 9,
@@ -391,8 +391,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "e4977bba163e786f96041b3b9fa8ce206ec0f5b5ae5dcd34178637b925270099"
       },
       "review": {
@@ -426,20 +426,20 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
       "path": "prisma-compute/SKILL.md",
       "slug": "prisma-compute",
       "name": "prisma-compute",
-      "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting a Prisma app, `prisma deploy`, `prisma dev module.ts`, Prisma Composer apps (`module.ts`, `compute()`, the `composer` section of `prisma.config.ts`), preview stages, deploy on push (`prisma git connect`, `prisma/cloud-deploy-action`), `prisma service` logs, versions, rollback, or custom domains, `project env`, `PRISMA_SERVICE_TOKEN`, regions, 504s, sleeping instances, or `waitUntil`; also when a project still uses the removed `@prisma/cli app deploy`, `prisma.compute.ts`, `defineComputeConfig`, `compute:deploy`, or `build logs` surface.",
+      "description": "Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Use whenever the user mentions Prisma Compute, deploying or hosting an app on Prisma (\"deploy my app\", \"put it online\"), `prisma deploy`, the `service` section of `prisma.config.ts`, `prisma dev`, Prisma Composer apps (`module.ts`, `compute()`, the `composer` section of `prisma.config.ts`), preview environments, deploy on push (Prisma Builds, `prisma git connect`, `prisma/cloud-deploy-action`), `prisma build list`, `prisma service` logs, versions, rollback, or custom domains, `project env`, `PRISMA_SERVICE_TOKEN`, regions, 504s, sleeping instances, or `waitUntil`; also when a project still uses the removed `@prisma/cli app deploy`, `prisma.compute.ts`, `defineComputeConfig`, or `compute:deploy` surface, or the old `prisma deploy module.ts --stage` form.",
       "frontmatter": {
         "license": "MIT",
         "metadata": {
           "author": "prisma",
-          "version": "2.1.0"
+          "version": "3.0.0"
         }
       },
       "license": {
@@ -448,95 +448,95 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
-        "skillMdHash": "c22850acd10955df858784189f02f8c41e90853d7c89c05aa2c9aecc8f38dffb",
-        "bundleHash": "6be4aba8f6be5df360673e1f9a4678e56625a0b04329d69a34619dda11afd5bd",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
+        "skillMdHash": "71f367b28fd9846c112cce0b2ceb3d2d35716a3e454a2df8a249b71bd7e3919d",
+        "bundleHash": "be475fc02e52e29b621220624fd23a30486f79a75f3a5d39274bf7e260e4d15d",
         "filesFetched": 12,
         "filesSkipped": 0,
-        "bytesFetched": 88850
+        "bytesFetched": 109170
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 17409,
+          "size": 20996,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "references/app-composer-setup.md",
-          "size": 8273,
+          "size": 9334,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/app-framework-builds.md",
-          "size": 5002,
+          "size": 5358,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/automation-create-prisma.md",
-          "size": 4126,
+          "size": 4280,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/automation-rest-api.md",
-          "size": 5651,
+          "size": 6009,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/cli-command-map.md",
-          "size": 8222,
+          "size": 9568,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/debug-deploy-failures.md",
-          "size": 9507,
+          "size": 12602,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/deploy-cli-and-ci.md",
-          "size": 7004,
+          "size": 8597,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/deploy-existing-app.md",
-          "size": 7267,
+          "size": 11891,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/deploy-on-push.md",
-          "size": 4699,
+          "size": 7833,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/ops-services-and-config.md",
-          "size": 6743,
+          "size": 7318,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "references/runtime-requirements.md",
-          "size": 4947,
+          "size": 5384,
           "kind": "reference",
           "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 4353,
+        "bodyTokensEstimate": 5249,
         "fileCount": 12,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -547,7 +547,7 @@
         "coverage": {
           "filesScanned": 12,
           "filesSkipped": 0,
-          "bytesScanned": 88850,
+          "bytesScanned": 109170,
           "limitations": []
         },
         "flags": [
@@ -557,31 +557,36 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 103,
-                "excerpt": "dev module.ts` runs the whole app locally with no credentials. Verify each local URL before deploying. - `deploy-production-intent` - A deplo"
+                "line": 107,
+                "excerpt": "px prisma dev` runs the whole app locally with no credentials. Without Composer, run the app's own start command with `PORT` set. Verify each"
               },
               {
                 "file": "references/cli-command-map.md",
-                "line": 39,
-                "excerpt": "` | `--name`, `--fresh` | Composer app, local, no credentials | | `init` | `--skills <agents>`, `--postinstall/--no-postinstall` | Local only"
+                "line": 41,
+                "excerpt": "fresh`, `--detach` | Composer app only, local, no credentials. `dev url <address>`, `dev stop` | | `init` | `--skills <agents>`, `--postinsta"
               },
               {
                 "file": "references/debug-deploy-failures.md",
-                "line": 21,
-                "excerpt": "module.ts prisma.config.ts node --version test -f .env && sed 's/=.*/=<redacted>/' .env ``` Re-run the failing command with `--json`"
+                "line": 22,
+                "excerpt": "ild\"\\|\"start\"' package.json node --version test -f .env && sed 's/=.*/=<redacted>/' .env ``` Re-run the failing command with `--json`"
               },
               {
                 "file": "references/deploy-cli-and-ci.md",
-                "line": 22,
-                "excerpt": "| |-------------|-----| | Run the app locally, no credentials | `npm run build && npx prisma dev module.ts` | | Deploy a preview | `npm run b"
+                "line": 26,
+                "excerpt": "ry module.ts`) | | Run a Composer app locally, no credentials | `npm run build && npx prisma dev` | | Deploy under another app name | `npx pr"
+              },
+              {
+                "file": "references/deploy-existing-app.md",
+                "line": 30,
+                "excerpt": "output, or the folder of static files. `.git` and `.env*` files are never uploaded. What the app must do: - Listen on the port in `"
               },
               {
                 "file": "references/ops-services-and-config.md",
-                "line": 78,
+                "line": 91,
                 "excerpt": "hell environment npx prisma project env add --file .env.preview --role preview npx prisma project env add API_BASE_URL=https://staging."
               }
             ],
-            "note": "References credential files or secret stores."
+            "note": "References credential files or secret stores. Possible negated/teaching context; verify manually."
           },
           {
             "code": "DEPENDENCY_INSTALL",
@@ -589,8 +594,8 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 136,
-                "excerpt": "ease, which may not work with them: ```bash npm install @prisma/composer @prisma/composer-prisma-cloud npm install -D prisma npx"
+                "line": 142,
+                "excerpt": "prisma`, install it and sync the package skills: `npm install -D prisma && npx prisma skills sync`. In a Prisma 6 or 7 project, run the comma"
               },
               {
                 "file": "references/app-composer-setup.md",
@@ -606,7 +611,7 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 129,
+                "line": 134,
                 "excerpt": "ents/{deploymentId}/logs`, and `/v1/builds` from `https://api.prisma.io/v1/doc`. Do not build new deploy tooling on `@prisma/compute-sdk`."
               },
               {
@@ -616,12 +621,12 @@
               },
               {
                 "file": "references/app-framework-builds.md",
-                "line": 74,
+                "line": 76,
                 "excerpt": "r.mjs\"`. ## References - [Port an existing app](https://www.prisma.io/docs/composer/porting-an-app) - [Framework guides](https://www.pri"
               },
               {
                 "file": "references/automation-create-prisma.md",
-                "line": 88,
+                "line": 87,
                 "excerpt": "review`. ## References - [create-prisma on npm](https://www.npmjs.com/package/create-prisma) - [Deploy your first app](https://www.prism"
               },
               {
@@ -631,7 +636,7 @@
               },
               {
                 "file": "references/cli-command-map.md",
-                "line": 135,
+                "line": 139,
                 "excerpt": "api --json ``` ## References - [CLI reference](https://www.prisma.io/docs/cli) - [Global flags](https://www.prisma.io/docs/cli/global-f"
               }
             ],
@@ -640,9 +645,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "scannedBundleHash": "6be4aba8f6be5df360673e1f9a4678e56625a0b04329d69a34619dda11afd5bd"
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "scannedBundleHash": "be475fc02e52e29b621220624fd23a30486f79a75f3a5d39274bf7e260e4d15d"
       },
       "review": {
         "status": "unreviewed",
@@ -674,8 +679,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -697,13 +702,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "f1f95a5f596ad4260649a20e56cf77f1d24222b56ba6f7b12b24ec6e5ac39477",
         "bundleHash": "db4441a3adcf7e632ee20b770c2ab247d4ea4b650bbad9e211c350bb427540f4",
         "filesFetched": 1,
@@ -749,8 +754,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "db4441a3adcf7e632ee20b770c2ab247d4ea4b650bbad9e211c350bb427540f4"
       },
       "review": {
@@ -786,8 +791,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -808,13 +813,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "cb8f4127acb259a1827140ee6201ed46f872021254902a86d5fadcd6d2b8a409",
         "bundleHash": "412b59158932dcfd9349fdd51d6c3c617d7a2219494de560e05ecea1bbc53643",
         "filesFetched": 1,
@@ -860,8 +865,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "412b59158932dcfd9349fdd51d6c3c617d7a2219494de560e05ecea1bbc53643"
       },
       "review": {
@@ -891,8 +896,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -913,13 +918,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "6f4b25ef8c7a703447d8388edc87889d45ca9aba8a0d0e87c7f81f71b986ed50",
         "bundleHash": "4fa6b12fc01d851e0db8fbb247b6256ed198b9776a6db6abe38ec0c3b7a81ea6",
         "filesFetched": 6,
@@ -1037,8 +1042,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "4fa6b12fc01d851e0db8fbb247b6256ed198b9776a6db6abe38ec0c3b7a81ea6"
       },
       "review": {
@@ -1068,8 +1073,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -1090,13 +1095,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "3acca3eded99f793ad72ad10e269a766b37315cbdb35e210be66a889b64bb9ec",
         "bundleHash": "e22a84f78a50d867fdab18b565a1cc9f15fec21dc94cc2d01bf9a6fd8b418ad4",
         "filesFetched": 9,
@@ -1289,8 +1294,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "e22a84f78a50d867fdab18b565a1cc9f15fec21dc94cc2d01bf9a6fd8b418ad4"
       },
       "review": {
@@ -1320,8 +1325,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -1342,18 +1347,18 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "cf616b449d5fabf69ffecf151d92ab41aaa429b4bd52c4323029db88eff644d6",
-        "bundleHash": "1d14194fc9bd419da22cb3d516ed45fc886c5291a8d67a8d166f9f90112eb44c",
+        "bundleHash": "94e6d582a7e96748525c3b741b826061751ba00b27bfbff13f0a510f66d03d52",
         "filesFetched": 4,
         "filesSkipped": 0,
-        "bytesFetched": 23311
+        "bytesFetched": 23446
       },
       "files": [
         {
@@ -1376,7 +1381,7 @@
         },
         {
           "path": "references/vercel-marketplace.md",
-          "size": 11633,
+          "size": 11768,
           "kind": "reference",
           "scanned": true
         }
@@ -1393,7 +1398,7 @@
         "coverage": {
           "filesScanned": 4,
           "filesSkipped": 0,
-          "bytesScanned": 23311,
+          "bytesScanned": 23446,
           "limitations": []
         },
         "flags": [
@@ -1445,7 +1450,7 @@
               },
               {
                 "file": "references/vercel-marketplace.md",
-                "line": 90,
+                "line": 91,
                 "excerpt": "database queries. Sources: [vercel integration](https://vercel.com/docs/cli/integration), [vercel env](https://vercel.com/docs/cli/env),"
               }
             ],
@@ -1454,9 +1459,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "scannedBundleHash": "1d14194fc9bd419da22cb3d516ed45fc886c5291a8d67a8d166f9f90112eb44c"
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "scannedBundleHash": "94e6d582a7e96748525c3b741b826061751ba00b27bfbff13f0a510f66d03d52"
       },
       "review": {
         "status": "unreviewed",
@@ -1488,8 +1493,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -1510,13 +1515,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "4ecb78c25e7fd42663b81f9b6c7ce0b194c096d58a3f1880c08d8094db621d5b",
         "bundleHash": "4e324547c6b6dd55c59382a698e4ed31e0ab7d9ce48446cb11e8fbd93fb5f3a7",
         "filesFetched": 4,
@@ -1595,8 +1600,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "4e324547c6b6dd55c59382a698e4ed31e0ab7d9ce48446cb11e8fbd93fb5f3a7"
       },
       "review": {
@@ -1629,8 +1634,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -1651,13 +1656,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "f8d565a1bc2f598ccfce6b0f9e9adcb3450ad65639e3e969a1e0d03e2d349c82",
         "bundleHash": "ebda673015a94aadb71b7e19ae4e8fd7820baf03590f60f5bb2a4f92be32b112",
         "filesFetched": 1,
@@ -1703,8 +1708,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "ebda673015a94aadb71b7e19ae4e8fd7820baf03590f60f5bb2a4f92be32b112"
       },
       "review": {
@@ -1735,8 +1740,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     },
     {
@@ -1757,13 +1762,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "latestCommitAt": "2026-12-11T11:08:31Z",
-        "latestTreeSha": "4970eeebc89423e0ac0d04259a50c8b55892c84d"
+        "latestCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "latestCommitAt": "2026-12-15T08:35:25Z",
+        "latestTreeSha": "241c00b21795c664b1853d63661ab91836e269fc"
       },
       "snapshot": {
-        "commit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
-        "syncedAt": "2026-12-14T19:32:39.736Z",
+        "commit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
+        "syncedAt": "2026-12-15T23:22:40.366Z",
         "skillMdHash": "af25c4df848d751bb5d22aff3a9e933b296e858359a99d1a6718aed2ef4ce827",
         "bundleHash": "5149baf6ff47faa27c22924a4e715e64093160a1e019a31b77be5c71662a5cb7",
         "filesFetched": 8,
@@ -1915,8 +1920,8 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:39.736Z",
-        "scannedCommit": "4d24bca610f6abe794a3f973c906d1fa0526a366",
+        "scannedAt": "2026-12-15T23:22:40.366Z",
+        "scannedCommit": "78e8a4c8458f088b772d1d0177c3a632024d3f3d",
         "scannedBundleHash": "5149baf6ff47faa27c22924a4e715e64093160a1e019a31b77be5c71662a5cb7"
       },
       "review": {
@@ -1946,8 +1951,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:21.403Z",
-        "lastSyncedAt": "2026-12-14T19:32:39.736Z",
-        "upstreamUpdatedAt": "2026-12-11T11:08:31Z"
+        "lastSyncedAt": "2026-12-15T23:22:40.366Z",
+        "upstreamUpdatedAt": "2026-12-15T08:35:25Z"
       }
     }
   ]

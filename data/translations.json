@@ -155,6 +155,12 @@
     "provider": "manual",
     "at": "2026-11-15T13:12:02.477Z"
   },
+  "mattpocock/skills/ea": {
+    "zh": "你的行政助理：把任何东西交给它，它都会记住它学到的东西，而你永远不会管理它的上下文。",
+    "source": "7d6977123a4f113f",
+    "provider": "google",
+    "at": "2026-12-15T23:22:50.658Z"
+  },
   "mattpocock/skills/git-guardrails-claude-code": {
     "zh": "为 Claude Code 配置 hooks，在执行前拦截危险 git 命令，如 push、reset --hard、clean、branch -D。",
     "source": "ef9934d743dc6751",
@@ -456,10 +462,10 @@
     "at": "2026-11-15T13:12:02.476Z"
   },
   "prisma/skills/prisma-compute": {
-    "zh": "用 Prisma 8 CLI 在 Prisma Compute 上部署与运维应用，涵盖部署、预览阶段、日志、回滚、自定义域名与常见故障。",
-    "source": "74a393ad15de74fe",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "使用 Prisma 8 CLI 在 Prisma Compute 上部署和操作应用程序。每当用户提到 Prisma Compute、在 Prisma 上部署或托管应用程序（“部署我的应用程序”、“将其上线”）、“prisma deploy”、“prisma.config.ts”的“service”部分、“prisma dev”、Prisma Composer 应用程序（“module.ts”、“compute()”、“prisma.config”的“composer”部分）时使用。ts`）、预览环境、推送部署（Prisma 构建、`prisma git connect`、`prisma/cloud-deploy-action`）、`prisma 构建列表`、`prisma 服务`日志、版本、回滚或自定义域、`project env`、`PRISMA_SERVICE_TOKEN`、区域、504s、睡眠实例或`waitUntil`；另外，当项目仍然使用已删除的“@prisma/cli app deploy”时，`prisma.compute.ts`、`defineComputeConfig` 或 `compute:deploy` 表面，或旧的 `prisma deploy module.ts --stage` 形式。",
+    "source": "af1c17ae265ae0bc",
+    "provider": "google",
+    "at": "2026-12-15T23:22:53.171Z"
   },
   "prisma/skills/prisma-database-setup": {
     "zh": "配置 Prisma 项目的数据库连接与 schema。",
@@ -678,9 +684,9 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "vercel-labs/skills/find-skills": {
-    "zh": "从命令行搜索开放 Agent Skills 生态并安装匹配的 skill。",
-    "source": "ae20b48793b11f53",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.476Z"
+    "zh": "帮助用户发现和安装代理技能。当用户要求查找或安装一项技能，或者询问某项任务是否存在技能时使用。跳过不需要新功能的普通操作方法问题。",
+    "source": "5e594086dd0c69f8",
+    "provider": "google",
+    "at": "2026-12-15T23:22:49.628Z"
   }
 }

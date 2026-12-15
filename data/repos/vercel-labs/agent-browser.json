@@ -5,13 +5,13 @@
     "repo": "agent-browser",
     "fullName": "vercel-labs/agent-browser",
     "url": "https://github.com/vercel-labs/agent-browser",
-    "stars": 56273,
+    "stars": 56343,
     "licenseSpdx": "Apache-2.0",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
     "headCommit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
     "archived": false,
-    "pushedAt": "2026-12-14T18:55:38Z"
+    "pushedAt": "2026-12-15T18:34:59Z"
   },
   "skills": [
     {
@@ -35,7 +35,7 @@
       },
       "snapshot": {
         "commit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
-        "syncedAt": "2026-12-14T19:32:45.820Z",
+        "syncedAt": "2026-12-15T23:22:46.114Z",
         "skillMdHash": "7d46deeb0101e84f8d70fd2e5cd18e3b6017edfb973607ff23e95e22c92ce73e",
         "bundleHash": "7fd53ade8282cbf7280480411cb8b1c6102bfa9926be5550ac5515a016e00fbe",
         "filesFetched": 1,
@@ -68,7 +68,7 @@
         "flags": [],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-14T19:32:45.820Z",
+        "scannedAt": "2026-12-15T23:22:46.114Z",
         "scannedCommit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
         "scannedBundleHash": "7fd53ade8282cbf7280480411cb8b1c6102bfa9926be5550ac5515a016e00fbe"
       },
@@ -105,8 +105,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-14T19:32:45.820Z",
-        "upstreamUpdatedAt": "2026-12-14T18:55:38Z"
+        "lastSyncedAt": "2026-12-15T23:22:46.114Z",
+        "upstreamUpdatedAt": "2026-12-15T18:34:59Z"
       }
     }
   ]
