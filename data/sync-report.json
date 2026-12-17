@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T14:32:44.728Z",
+  "generatedAt": "2026-12-17T10:00:27.120Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -19,9 +19,9 @@
     },
     {
       "fullName": "vercel-labs/skills",
-      "commit": "aa68c188ed117887708f51c7cc051a837e2f955f",
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
       "mode": "tarball",
-      "tarballBytes": 537853,
+      "tarballBytes": 557559,
       "skills": 1,
       "treeTruncated": false
     },
@@ -59,7 +59,7 @@
     },
     {
       "fullName": "shadcn-ui/ui",
-      "commit": "e6e247e855b0a72d056db5645541a39399ddf6da",
+      "commit": "a934a52d241f9c6648a153680ea52bd13eb924a1",
       "mode": "api",
       "tarballBytes": 0,
       "skills": 2,
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "d0f06133e8e30f699c6ac7d435e4dd04c899beea",
+      "commit": "879d395ebe80cb7f81d4725341d76e478bbc7844",
       "mode": "tarball",
-      "tarballBytes": 5805409,
+      "tarballBytes": 5812941,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "mode": "tarball",
-      "tarballBytes": 289593,
+      "tarballBytes": 289847,
       "skills": 39,
       "treeTruncated": false
     }
