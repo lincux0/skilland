@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:00:27.120Z",
+  "generatedAt": "2026-12-18T09:47:53.510Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -51,15 +51,15 @@
     },
     {
       "fullName": "prisma/skills",
-      "commit": "556883610f4e5e0364c810b280d0cb862666bb30",
+      "commit": "76973cd0a86111a590b20fa3a2f7549b2eba0988",
       "mode": "tarball",
-      "tarballBytes": 113015,
+      "tarballBytes": 117788,
       "skills": 11,
       "treeTruncated": false
     },
     {
       "fullName": "shadcn-ui/ui",
-      "commit": "a934a52d241f9c6648a153680ea52bd13eb924a1",
+      "commit": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
       "mode": "api",
       "tarballBytes": 0,
       "skills": 2,
@@ -67,9 +67,9 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "879d395ebe80cb7f81d4725341d76e478bbc7844",
+      "commit": "ed013c7919d514160a27a821e76874c12e7177ad",
       "mode": "tarball",
-      "tarballBytes": 5812941,
+      "tarballBytes": 5836067,
       "skills": 1,
       "treeTruncated": false
     },
@@ -89,8 +89,8 @@
     "complete": 104,
     "partial": 9,
     "criticalFlags": 0,
-    "translated": 0,
-    "translationPending": 0,
+    "translated": 1,
+    "translationPending": 1,
     "translationFailed": 0
   }
 }
