@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T09:47:53.510Z",
+  "generatedAt": "2026-12-19T09:22:41.251Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -59,7 +59,7 @@
     },
     {
       "fullName": "shadcn-ui/ui",
-      "commit": "b19754fa65a9b47d361d1c4c3d4167505fdaf41c",
+      "commit": "b37b8de86abf8da35698ac8a0249118959330ed6",
       "mode": "api",
       "tarballBytes": 0,
       "skills": 2,
@@ -67,17 +67,17 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "ed013c7919d514160a27a821e76874c12e7177ad",
+      "commit": "bc164e7293773c52daa7444d79984543099a5c2f",
       "mode": "tarball",
-      "tarballBytes": 5836067,
+      "tarballBytes": 5849016,
       "skills": 1,
       "treeTruncated": false
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "commit": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "mode": "tarball",
-      "tarballBytes": 289847,
+      "tarballBytes": 290274,
       "skills": 39,
       "treeTruncated": false
     }
@@ -89,8 +89,8 @@
     "complete": 104,
     "partial": 9,
     "criticalFlags": 0,
-    "translated": 1,
-    "translationPending": 1,
+    "translated": 0,
+    "translationPending": 0,
     "translationFailed": 0
   }
 }
