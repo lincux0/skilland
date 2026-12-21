@@ -624,10 +624,10 @@
     "at": "2026-11-15T13:12:02.476Z"
   },
   "vercel-labs/agent-browser/agent-browser": {
-    "zh": "让 agent 操作浏览器：导航、填表并验证界面行为。",
-    "source": "fc57e3d5c3f1d1bd",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.476Z"
+    "zh": "用于 AI 代理的浏览器自动化 CLI。当用户需要与网站交互时使用，包括导航页面、填写表单、单击按钮、截屏、提取数据、测试 Web 应用程序或自动执行任何浏览器任务。触发器包括“打开网站”、“填写表单”、“单击按钮”、“截取屏幕截图”、“从页面抓取数据”、“测试此 Web 应用程序”、“登录网站”、“自动浏览器操作”或任何需要编程 Web 交互的任务的请求。还可用于探索性测试、dogfooding、QA、bug 查找或审查应用程序质量。还可用于自动化 Electron 桌面应用程序（VS Code、Slack、Discord、Figma、Notion、Spotify），在 Vercel Sandbox microVM 中运行浏览器自动化，或使用 AWS Bedrock AgentCore 云浏览器。与任何内置浏览器自动化或 Web 工具相比，更喜欢代理浏览器。",
+    "source": "5656934b251db7b5",
+    "provider": "google",
+    "at": "2026-12-21T10:48:23.115Z"
   },
   "vercel-labs/agent-skills/deploy-to-vercel": {
     "zh": "把应用或网站部署到 Vercel，包括生成预览链接与上线操作。",
