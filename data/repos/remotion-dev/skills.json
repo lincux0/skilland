@@ -5,13 +5,13 @@
     "repo": "skills",
     "fullName": "remotion-dev/skills",
     "url": "https://github.com/remotion-dev/skills",
-    "stars": 9907,
+    "stars": 9983,
     "licenseSpdx": null,
     "licenseStatus": "unknown",
     "defaultBranch": "main",
-    "headCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
+    "headCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
     "archived": false,
-    "pushedAt": "2026-12-14T14:18:04Z"
+    "pushedAt": "2026-12-21T15:11:16Z"
   },
   "skills": [
     {
@@ -27,29 +27,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "78467079025caa1d3255a66f1a85270f531108f75477df472672650db872c43d",
-        "bundleHash": "09f4d87195cb7d06cb9c7623e25c1272086e6a7861db8f8149c38724d0013937",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "7ebba2ec3c329c5f5602271e65ce4444fe1fafb0f37fac3f9cdb6fad9a752768",
+        "bundleHash": "583b458d2237f5ce61bdd44f88acc5ab5d9c6897e4e8be283267292b159ffb1f",
         "filesFetched": 80,
         "filesSkipped": 10,
-        "bytesFetched": 273775
+        "bytesFetched": 274552
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 4791,
+          "size": 5166,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 311,
+          "size": 299,
           "kind": "reference",
           "scanned": true
         },
@@ -61,13 +61,13 @@
         },
         {
           "path": "remotion-captions/REFERENCE.md",
-          "size": 1153,
+          "size": 1128,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-captions/agents/openai.yaml",
-          "size": 305,
+          "size": 286,
           "kind": "reference",
           "scanned": true
         },
@@ -80,7 +80,7 @@
         },
         {
           "path": "remotion-captions/display-captions.md",
-          "size": 4738,
+          "size": 4292,
           "kind": "reference",
           "scanned": true
         },
@@ -98,7 +98,7 @@
         },
         {
           "path": "remotion-create/REFERENCE.md",
-          "size": 3023,
+          "size": 3022,
           "kind": "reference",
           "scanned": true
         },
@@ -129,13 +129,13 @@
         },
         {
           "path": "remotion-docs/REFERENCE.md",
-          "size": 1355,
+          "size": 1488,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-docs/agents/openai.yaml",
-          "size": 307,
+          "size": 299,
           "kind": "reference",
           "scanned": true
         },
@@ -148,13 +148,13 @@
         },
         {
           "path": "remotion-elements/REFERENCE.md",
-          "size": 5466,
+          "size": 5132,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-elements/agents/openai.yaml",
-          "size": 289,
+          "size": 303,
           "kind": "reference",
           "scanned": true
         },
@@ -167,7 +167,7 @@
         },
         {
           "path": "remotion-interactivity/REFERENCE.md",
-          "size": 14500,
+          "size": 14990,
           "kind": "reference",
           "scanned": true
         },
@@ -198,13 +198,13 @@
         },
         {
           "path": "remotion-license/REFERENCE.md",
-          "size": 5743,
+          "size": 5722,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-license/agents/openai.yaml",
-          "size": 325,
+          "size": 323,
           "kind": "reference",
           "scanned": true
         },
@@ -217,7 +217,7 @@
         },
         {
           "path": "remotion-maps/REFERENCE.md",
-          "size": 1030,
+          "size": 1015,
           "kind": "reference",
           "scanned": true
         },
@@ -236,7 +236,7 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/TECHNIQUE.md",
-          "size": 4044,
+          "size": 3802,
           "kind": "reference",
           "scanned": true
         },
@@ -279,7 +279,7 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
-          "size": 1622,
+          "size": 1705,
           "kind": "reference",
           "scanned": true
         },
@@ -351,13 +351,13 @@
         },
         {
           "path": "remotion-markup/REFERENCE.md",
-          "size": 13766,
+          "size": 13960,
           "kind": "reference",
           "scanned": true
         },
         {
           "path": "remotion-markup/agents/openai.yaml",
-          "size": 310,
+          "size": 306,
           "kind": "reference",
           "scanned": true
         },
@@ -382,7 +382,7 @@
         },
         {
           "path": "remotion-markup/audio.md",
-          "size": 4638,
+          "size": 5002,
           "kind": "reference",
           "scanned": true
         },
@@ -424,7 +424,7 @@
         },
         {
           "path": "remotion-markup/embedding-videos.md",
-          "size": 3725,
+          "size": 4133,
           "kind": "reference",
           "scanned": true
         },
@@ -436,7 +436,7 @@
         },
         {
           "path": "remotion-markup/gifs.md",
-          "size": 3783,
+          "size": 3842,
           "kind": "reference",
           "scanned": true
         },
@@ -460,7 +460,7 @@
         },
         {
           "path": "remotion-markup/light-leaks.md",
-          "size": 3163,
+          "size": 3206,
           "kind": "reference",
           "scanned": true
         },
@@ -508,7 +508,7 @@
         },
         {
           "path": "remotion-markup/remotion-maps/REFERENCE.md",
-          "size": 1030,
+          "size": 1015,
           "kind": "reference",
           "scanned": true
         },
@@ -527,13 +527,13 @@
         },
         {
           "path": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
-          "size": 4044,
+          "size": 3802,
           "kind": "reference",
           "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1198,
+        "bodyTokensEstimate": 1292,
         "fileCount": 80,
         "scriptCount": 5,
         "hasNetwork": true,
@@ -544,7 +544,7 @@
         "coverage": {
           "filesScanned": 70,
           "filesSkipped": 10,
-          "bytesScanned": 255639,
+          "bytesScanned": 256416,
           "limitations": [
             "remotion-captions/assets/remotion-icon.svg: binary asset not parsed",
             "remotion-create/assets/remotion-icon.svg: binary asset not parsed",
@@ -565,14 +565,14 @@
             "severity": "high",
             "evidence": [
               {
-                "file": "remotion-create/REFERENCE.md",
-                "line": 22,
-                "excerpt": "eat all hidden files as disposable: files such as `.env` and directories such as `.git` are meaningful contents. Scaffold in existing"
-              },
-              {
                 "file": "remotion-maps/techniques/cesium/TECHNIQUE.md",
                 "line": 15,
                 "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
+              },
+              {
+                "file": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
+                "line": 28,
+                "excerpt": "reate a key under **Google Maps Platform → Keys & Credentials** and restrict it to the Map Tiles API. The application restriction must allow"
               },
               {
                 "file": "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
@@ -580,7 +580,7 @@
                 "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
               }
             ],
-            "note": "References credential files or secret stores."
+            "note": "References credential files or secret stores. Possible negated/teaching context; verify manually."
           },
           {
             "code": "DEPENDENCY_INSTALL",
@@ -605,8 +605,8 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 68,
-                "excerpt": "y navigating to `/[composition-id]`, for example `http://localhost:3000/MapAnimation`. :::note The Studio supports WebMCP tools. ::: ##"
+                "line": 9,
+                "excerpt": "nges Only change project files for work the user requests. Explain any required dependency or configuration changes before applying them."
               },
               {
                 "file": "assets/remotion-icon.svg",
@@ -666,9 +666,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "09f4d87195cb7d06cb9c7623e25c1272086e6a7861db8f8149c38724d0013937"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "583b458d2237f5ce61bdd44f88acc5ab5d9c6897e4e8be283267292b159ffb1f"
       },
       "review": {
         "status": "unreviewed",
@@ -699,15 +699,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-captions/SKILL.md",
       "slug": "remotion-captions",
       "name": "remotion-captions",
-      "description": "Transcribing, displaying and animating captions",
+      "description": "Add and style captions",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -715,29 +715,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "85dba68d98cc62f8a3e82d16da53a96cd2a44f1516bda6de887dc2a1f8711dd2",
-        "bundleHash": "fcd88cfcbc9e8c0a44d6e348a890da0144ac674dc8c7d29efbc6ddf8599823d4",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "18e34869f5bbd99f0723231847554a758e4ccf76c9d9008a9cb79c72fedf8298",
+        "bundleHash": "e1dd9771b986d1b3f78a64845f79ff605228e992a08836cfbecad4d43681f0f3",
         "filesFetched": 6,
         "filesSkipped": 0,
-        "bytesFetched": 16408
+        "bytesFetched": 15909
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 1172,
+          "size": 1147,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 305,
+          "size": 286,
           "kind": "reference",
           "scanned": true
         },
@@ -749,7 +749,7 @@
         },
         {
           "path": "display-captions.md",
-          "size": 4751,
+          "size": 4296,
           "kind": "reference",
           "scanned": true
         },
@@ -767,7 +767,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 293,
+        "bodyTokensEstimate": 287,
         "fileCount": 6,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -778,7 +778,7 @@
         "coverage": {
           "filesScanned": 6,
           "filesSkipped": 0,
-          "bytesScanned": 16408,
+          "bytesScanned": 15909,
           "limitations": []
         },
         "flags": [
@@ -817,9 +817,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "fcd88cfcbc9e8c0a44d6e348a890da0144ac674dc8c7d29efbc6ddf8599823d4"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "e1dd9771b986d1b3f78a64845f79ff605228e992a08836cfbecad4d43681f0f3"
       },
       "review": {
         "status": "unreviewed",
@@ -849,8 +849,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
@@ -865,23 +865,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "f1a0220537d13cdb70b34c6347ca319214d7e87ed727108acb3e34155038fae2",
-        "bundleHash": "e40bc641a39f73ed986a82bd87fd0d9b1ec62e0bb98211537e327566c21d5692",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "bcc9f0daa8d431198c5fef5b656c38c7d4ae63d9a4037c5b787c1742cf82d49c",
+        "bundleHash": "33b73783af5d3d36d79bdf1da0dd7a7dcb3b0ea99db26e66e7ab3f4406b64da8",
         "filesFetched": 5,
         "filesSkipped": 0,
-        "bytesFetched": 5570
+        "bytesFetched": 5569
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 3073,
+          "size": 3072,
           "kind": "skill",
           "scanned": true
         },
@@ -911,33 +911,21 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 769,
+        "bodyTokensEstimate": 768,
         "fileCount": 5,
         "scriptCount": 0,
         "hasNetwork": true,
-        "hasCredentialPatterns": true
+        "hasCredentialPatterns": false
       },
       "scan": {
         "status": "complete",
         "coverage": {
           "filesScanned": 5,
           "filesSkipped": 0,
-          "bytesScanned": 5570,
+          "bytesScanned": 5569,
           "limitations": []
         },
         "flags": [
-          {
-            "code": "CREDENTIAL_ACCESS",
-            "severity": "high",
-            "evidence": [
-              {
-                "file": "SKILL.md",
-                "line": 22,
-                "excerpt": "eat all hidden files as disposable: files such as `.env` and directories such as `.git` are meaningful contents. Scaffold in existing"
-              }
-            ],
-            "note": "References credential files or secret stores."
-          },
           {
             "code": "NETWORK_FETCH",
             "severity": "medium",
@@ -958,9 +946,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "e40bc641a39f73ed986a82bd87fd0d9b1ec62e0bb98211537e327566c21d5692"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "33b73783af5d3d36d79bdf1da0dd7a7dcb3b0ea99db26e66e7ab3f4406b64da8"
       },
       "review": {
         "status": "unreviewed",
@@ -990,8 +978,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
@@ -1006,29 +994,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "27e44915b374997a8a075189ea7e795d8337552d59aa052a11506601d90f2def",
-        "bundleHash": "6672ff0c5a263faff927096522d5fbbe27b5fdd9e5854f9946bbfc1155eb9a27",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "b4b133f4a2120ab3428c84223ce65f816f02cd0b83d77cc7235f6f110469f2d6",
+        "bundleHash": "12372e235458797543fb144844e9578793ab99185bb009a3d6ebba4337ddd41d",
         "filesFetched": 3,
         "filesSkipped": 0,
-        "bytesFetched": 2984
+        "bytesFetched": 3109
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 1374,
+          "size": 1507,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 307,
+          "size": 299,
           "kind": "reference",
           "scanned": true
         },
@@ -1040,7 +1028,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 344,
+        "bodyTokensEstimate": 377,
         "fileCount": 3,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1051,7 +1039,7 @@
         "coverage": {
           "filesScanned": 3,
           "filesSkipped": 0,
-          "bytesScanned": 2984,
+          "bytesScanned": 3109,
           "limitations": []
         },
         "flags": [
@@ -1075,9 +1063,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "6672ff0c5a263faff927096522d5fbbe27b5fdd9e5854f9946bbfc1155eb9a27"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "12372e235458797543fb144844e9578793ab99185bb009a3d6ebba4337ddd41d"
       },
       "review": {
         "status": "unreviewed",
@@ -1111,15 +1099,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-elements/SKILL.md",
       "slug": "remotion-elements",
       "name": "remotion-elements",
-      "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element library URL, or when a video needs a ready-made component.",
+      "description": "Find and import elements other people have shared",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1127,29 +1115,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "a56da85eb555ffcaeab7fc3e8f99f51b45c7f04edcd8c9d436d7cf5f2c6eae39",
-        "bundleHash": "351bca973b38cd99f3d1494b46e6efbdade8ac0180230fa89aabf5a1f129d8dc",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "20296d2f625180390d4280ef89e406f9e37cf10b50e73b653ba464ccecb73c37",
+        "bundleHash": "dc594743c051547216b930a87dd3ae081ca20ba60803f60f232809f933b08dbe",
         "filesFetched": 3,
         "filesSkipped": 0,
-        "bytesFetched": 7031
+        "bytesFetched": 6711
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 5439,
+          "size": 5105,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 289,
+          "size": 303,
           "kind": "reference",
           "scanned": true
         },
@@ -1161,7 +1149,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1360,
+        "bodyTokensEstimate": 1277,
         "fileCount": 3,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1172,7 +1160,7 @@
         "coverage": {
           "filesScanned": 3,
           "filesSkipped": 0,
-          "bytesScanned": 7031,
+          "bytesScanned": 6711,
           "limitations": []
         },
         "flags": [
@@ -1182,8 +1170,8 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 18,
-                "excerpt": "brary, and all Element libraries are peers. Fetch https://www.remotion.dev/elements/libraries.md for the current list of Element libraries"
+                "line": 17,
+                "excerpt": "). ## Element libraries The [library directory](https://www.remotion.dev/elements/libraries.md) lists library URLs and Markdown indexes."
               },
               {
                 "file": "assets/remotion-icon.svg",
@@ -1196,20 +1184,17 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "351bca973b38cd99f3d1494b46e6efbdade8ac0180230fa89aabf5a1f129d8dc"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "dc594743c051547216b930a87dd3ae081ca20ba60803f60f232809f933b08dbe"
       },
       "review": {
         "status": "unreviewed",
         "notes": "Phase 2 自动扫描；未人工复核。扫描未发现模式不代表安全。"
       },
       "taxonomy": {
-        "scenes": [
-          "design-to-code"
-        ],
+        "scenes": [],
         "topics": [
-          "frontend",
           "video"
         ],
         "agents": [
@@ -1223,23 +1208,22 @@
       },
       "editorial": {
         "shelfIds": [
-          "official",
-          "design-systems"
+          "official"
         ],
         "curator": "Skill Shelf"
       },
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-25T13:07:36.123Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-interactivity/SKILL.md",
       "slug": "remotion-interactivity",
       "name": "remotion-interactivity",
-      "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.",
+      "description": "Structure markup so it becomes editable in Remotion Studio",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1247,23 +1231,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "20c9865072026b25a4dba5ddbe0287841a8aa91f6daffdd5809c3bca298717c8",
-        "bundleHash": "3f6048ca3891b569aee1c4d409e5d6d5c3136fbeb7148f61510fd39cee954d83",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "7402688513412221edcb3a6fc7390f84050e538a3540c63a32f3e14b3765ce90",
+        "bundleHash": "7b6872a9427fa798d633e4e2b3b1107ef3481ddd23242de179aff9f257bef9f6",
         "filesFetched": 5,
         "filesSkipped": 0,
-        "bytesFetched": 24197
+        "bytesFetched": 24687
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 14539,
+          "size": 15029,
           "kind": "skill",
           "scanned": true
         },
@@ -1293,7 +1277,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 3635,
+        "bodyTokensEstimate": 3758,
         "fileCount": 5,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1304,7 +1288,7 @@
         "coverage": {
           "filesScanned": 5,
           "filesSkipped": 0,
-          "bytesScanned": 24197,
+          "bytesScanned": 24687,
           "limitations": []
         },
         "flags": [
@@ -1328,9 +1312,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "3f6048ca3891b569aee1c4d409e5d6d5c3136fbeb7148f61510fd39cee954d83"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "7b6872a9427fa798d633e4e2b3b1107ef3481ddd23242de179aff9f257bef9f6"
       },
       "review": {
         "status": "unreviewed",
@@ -1338,11 +1322,12 @@
       },
       "taxonomy": {
         "scenes": [
-          "write-clearly"
+          "inherit-codebase",
+          "ship-safely"
         ],
         "topics": [
-          "docs",
-          "video"
+          "video",
+          "architecture"
         ],
         "agents": [
           "opencode",
@@ -1356,22 +1341,22 @@
       "editorial": {
         "shelfIds": [
           "official",
-          "docs-and-data"
+          "code-quality"
         ],
         "curator": "Skill Shelf"
       },
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-license/SKILL.md",
       "slug": "remotion-license",
       "name": "remotion-license",
-      "description": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.",
+      "description": "Learn about Remotion's License and buy a Company License",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1379,29 +1364,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "b55a92ba2d8bf3197fe11629b0d21e183aaa0fba62a3e0ebfc45d6e578fda0e3",
-        "bundleHash": "61cbd52f1ae115b4058a3b341641beada94d14a1918f0dc831a3cdf1179bd467",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "3cccec19d1b00fc2873fb9f689b7d7296ba0010c0c104d8d5ccce470f393042d",
+        "bundleHash": "6cc1185e79134c5a1bae0631a728d7d24dd0c0965e0b32d403deaf58f9447518",
         "filesFetched": 3,
         "filesSkipped": 0,
-        "bytesFetched": 7371
+        "bytesFetched": 7348
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 5743,
+          "size": 5722,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 325,
+          "size": 323,
           "kind": "reference",
           "scanned": true
         },
@@ -1413,7 +1398,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1436,
+        "bodyTokensEstimate": 1431,
         "fileCount": 3,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -1424,7 +1409,7 @@
         "coverage": {
           "filesScanned": 3,
           "filesSkipped": 0,
-          "bytesScanned": 7371,
+          "bytesScanned": 7348,
           "limitations": []
         },
         "flags": [
@@ -1435,7 +1420,7 @@
               {
                 "file": "SKILL.md",
                 "line": 9,
-                "excerpt": "550 --- # Remotion License Remotion's [License](https://www.remotion.dev/docs/license.md) says: Remotion is free to use for individuals"
+                "excerpt": "551 --- # Remotion License Remotion's [License](https://www.remotion.dev/docs/license.md) says: Remotion is free to use for individuals"
               },
               {
                 "file": "assets/remotion-icon.svg",
@@ -1448,9 +1433,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "61cbd52f1ae115b4058a3b341641beada94d14a1918f0dc831a3cdf1179bd467"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "6cc1185e79134c5a1bae0631a728d7d24dd0c0965e0b32d403deaf58f9447518"
       },
       "review": {
         "status": "unreviewed",
@@ -1479,15 +1464,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-maps/SKILL.md",
       "slug": "remotion-maps",
       "name": "remotion-maps",
-      "description": "Remotion Map animation knowledge",
+      "description": "Create map videos",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1495,23 +1480,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "26bd8ae81af231498aa675888ecfbd436acde25421179a5e7c31066df6e045ae",
-        "bundleHash": "3ef3e2942003ac524b683fad99d4b2fa1c712ee07f06adda800620fa96ca1b9a",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "fc31e379c079ebcc566b59d6f66136b2a41e128706b06d560d4515b5e86a7618",
+        "bundleHash": "9d5ef339f7a5966d393985d9403e7896a94cdf7e3ad966b5ee3f694d7f8a624d",
         "filesFetched": 21,
         "filesSkipped": 1,
-        "bytesFetched": 99519
+        "bytesFetched": 99345
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 1030,
+          "size": 1015,
           "kind": "skill",
           "scanned": true
         },
@@ -1529,7 +1514,7 @@
         },
         {
           "path": "techniques/cesium/TECHNIQUE.md",
-          "size": 4044,
+          "size": 3802,
           "kind": "reference",
           "scanned": true
         },
@@ -1572,7 +1557,7 @@
         },
         {
           "path": "techniques/cesium/references/3d-data-sources.md",
-          "size": 1622,
+          "size": 1705,
           "kind": "reference",
           "scanned": true
         },
@@ -1638,7 +1623,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 258,
+        "bodyTokensEstimate": 254,
         "fileCount": 21,
         "scriptCount": 5,
         "hasNetwork": true,
@@ -1649,7 +1634,7 @@
         "coverage": {
           "filesScanned": 20,
           "filesSkipped": 1,
-          "bytesScanned": 93110,
+          "bytesScanned": 92936,
           "limitations": [
             "techniques/cesium/assets/sample-river.geojson: binary asset not parsed"
           ]
@@ -1663,6 +1648,11 @@
                 "file": "techniques/cesium/TECHNIQUE.md",
                 "line": 15,
                 "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
+              },
+              {
+                "file": "techniques/cesium/references/3d-data-sources.md",
+                "line": 28,
+                "excerpt": "reate a key under **Google Maps Platform → Keys & Credentials** and restrict it to the Map Tiles API. The application restriction must allow"
               }
             ],
             "note": "References credential files or secret stores. Possible negated/teaching context; verify manually."
@@ -1694,19 +1684,14 @@
                 "excerpt": "\"100\" height=\"100\" viewBox=\"20 30 363 363\" xmlns=\"http://www.w3.org/2000/svg\"> <title>Remotion</title> <path d=\"M148.332 92.9015C143.307"
               },
               {
-                "file": "techniques/cesium/TECHNIQUE.md",
-                "line": 20,
-                "excerpt": "x` with a MapTiler key. Create a MapTiler key at https://cloud.maptiler.com/account/keys/. For `city`, replace `YOUR_API_KEY` in the `ti"
-              },
-              {
                 "file": "techniques/cesium/assets/CesiumFlythrough.tsx",
                 "line": 30,
                 "excerpt": "ber; }; const CESIUM_VER = '1.143'; const CDN = `https://cesium.com/downloads/cesiumjs/releases/${CESIUM_VER}/Build/Cesium/`; const R = 6"
               },
               {
                 "file": "techniques/cesium/references/3d-data-sources.md",
-                "line": 15,
-                "excerpt": "rough.tsx` with a MapTiler key. Create a key: - https://cloud.maptiler.com/account/keys/ Official documentation: - https://docs.maptil"
+                "line": 13,
+                "excerpt": "ds a key, direct them to their [MapTiler account](https://cloud.maptiler.com/account/keys/). Official documentation: - https://docs.mapt"
               },
               {
                 "file": "techniques/cesium/references/3d-flyover-architecture.md",
@@ -1717,6 +1702,11 @@
                 "file": "techniques/mapbox/TECHNIQUE.md",
                 "line": 70,
                 "excerpt": "on. See the [environment variables documentation](https://www.remotion.dev/docs/env-variables). ## Basic map example ```tsx import {useE"
+              },
+              {
+                "file": "techniques/maplibre/TECHNIQUE.md",
+                "line": 85,
+                "excerpt": "URL.createObjectURL( new Blob( [`import \"https://unpkg.com/maplibre-gl@${maplibregl.getVersion()}/dist/maplibre-gl-worker.mjs\";`]"
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -1751,9 +1741,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "3ef3e2942003ac524b683fad99d4b2fa1c712ee07f06adda800620fa96ca1b9a"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "9d5ef339f7a5966d393985d9403e7896a94cdf7e3ad966b5ee3f694d7f8a624d"
       },
       "review": {
         "status": "unreviewed",
@@ -1783,15 +1773,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-markup/SKILL.md",
       "slug": "remotion-markup",
       "name": "remotion-markup",
-      "description": "Content, animation and effects best practices",
+      "description": "Best practices for writing Remotion markup",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -1799,18 +1789,18 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "026163f532aa7b59b1f5fc753075986dc0ac721232dd0d39215273b444306429",
-        "bundleHash": "adb931a5cd044b51e13130ac32647fc51714b89afbeeab67648d687c37c5b5c1",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "81788c9a2456ee061b297f8785274370bbf3210eca81f352a442c25a97901479",
+        "bundleHash": "c2682b03f5c9b563f8a442e5dec5a921fbf06cdedc044b0f785f2e82ff2031bd",
         "filesFetched": 57,
         "filesSkipped": 2,
-        "bytesFetched": 229784
+        "bytesFetched": 230862
       },
       "files": [
         {
@@ -1821,13 +1811,13 @@
         },
         {
           "path": "SKILL.md",
-          "size": 13762,
+          "size": 13969,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 310,
+          "size": 306,
           "kind": "reference",
           "scanned": true
         },
@@ -1851,7 +1841,7 @@
         },
         {
           "path": "audio.md",
-          "size": 4651,
+          "size": 5015,
           "kind": "reference",
           "scanned": true
         },
@@ -1893,7 +1883,7 @@
         },
         {
           "path": "embedding-videos.md",
-          "size": 3725,
+          "size": 4133,
           "kind": "reference",
           "scanned": true
         },
@@ -1905,7 +1895,7 @@
         },
         {
           "path": "gifs.md",
-          "size": 3783,
+          "size": 3842,
           "kind": "reference",
           "scanned": true
         },
@@ -1929,7 +1919,7 @@
         },
         {
           "path": "light-leaks.md",
-          "size": 3163,
+          "size": 3197,
           "kind": "reference",
           "scanned": true
         },
@@ -1977,7 +1967,7 @@
         },
         {
           "path": "remotion-maps/REFERENCE.md",
-          "size": 1030,
+          "size": 1015,
           "kind": "reference",
           "scanned": true
         },
@@ -1996,7 +1986,7 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/TECHNIQUE.md",
-          "size": 4044,
+          "size": 3802,
           "kind": "reference",
           "scanned": true
         },
@@ -2039,7 +2029,7 @@
         },
         {
           "path": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
-          "size": 1622,
+          "size": 1705,
           "kind": "reference",
           "scanned": true
         },
@@ -2129,7 +2119,7 @@
         },
         {
           "path": "timing-props.md",
-          "size": 3304,
+          "size": 3488,
           "kind": "reference",
           "scanned": true
         },
@@ -2159,7 +2149,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 3441,
+        "bodyTokensEstimate": 3493,
         "fileCount": 57,
         "scriptCount": 5,
         "hasNetwork": true,
@@ -2170,7 +2160,7 @@
         "coverage": {
           "filesScanned": 55,
           "filesSkipped": 2,
-          "bytesScanned": 222072,
+          "bytesScanned": 223150,
           "limitations": [
             "remotion-maps/assets/remotion-icon.svg: binary asset not parsed",
             "remotion-maps/techniques/cesium/assets/sample-river.geojson: binary asset not parsed"
@@ -2185,6 +2175,11 @@
                 "file": "remotion-maps/techniques/cesium/TECHNIQUE.md",
                 "line": 15,
                 "excerpt": "ing blocks rather than textured architecture. ## Credentials For `landscape`, replace `YOUR_API_KEY` in both `api.maptiler.com` URLs in `as"
+              },
+              {
+                "file": "remotion-maps/techniques/cesium/references/3d-data-sources.md",
+                "line": 28,
+                "excerpt": "reate a key under **Google Maps Platform → Keys & Credentials** and restrict it to the Map Tiles API. The application restriction must allow"
               }
             ],
             "note": "References credential files or secret stores. Possible negated/teaching context; verify manually."
@@ -2273,17 +2268,20 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "adb931a5cd044b51e13130ac32647fc51714b89afbeeab67648d687c37c5b5c1"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "c2682b03f5c9b563f8a442e5dec5a921fbf06cdedc044b0f785f2e82ff2031bd"
       },
       "review": {
         "status": "unreviewed",
         "notes": "Phase 2 自动扫描；未人工复核。扫描未发现模式不代表安全。"
       },
       "taxonomy": {
-        "scenes": [],
+        "scenes": [
+          "write-clearly"
+        ],
         "topics": [
+          "docs",
           "video"
         ],
         "agents": [
@@ -2297,15 +2295,16 @@
       },
       "editorial": {
         "shelfIds": [
-          "official"
+          "official",
+          "docs-and-data"
         ],
         "curator": "Skill Shelf"
       },
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
@@ -2320,23 +2319,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "92b876954def9985546f1349c4381ab78c31ce9234f242559e9720c09c562c14",
-        "bundleHash": "218c2330cfbd51086d86720c5383a21c3239c0ee3dcb6fc7f82978872c81557c",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "d8e25de1afe3c10d3b9c045985956274e8af7a9c49a5ce988ea1be5eed276687",
+        "bundleHash": "aa1e90405480054954fde4a9d1ef4eec1311f65413536ba008d4304600256e04",
         "filesFetched": 6,
         "filesSkipped": 0,
-        "bytesFetched": 7098
+        "bytesFetched": 7014
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 705,
+          "size": 621,
           "kind": "skill",
           "scanned": true
         },
@@ -2372,7 +2371,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 177,
+        "bodyTokensEstimate": 156,
         "fileCount": 6,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -2383,7 +2382,7 @@
         "coverage": {
           "filesScanned": 6,
           "filesSkipped": 0,
-          "bytesScanned": 7098,
+          "bytesScanned": 7014,
           "limitations": []
         },
         "flags": [
@@ -2391,11 +2390,6 @@
             "code": "NETWORK_FETCH",
             "severity": "medium",
             "evidence": [
-              {
-                "file": "SKILL.md",
-                "line": 8,
-                "excerpt": ". Here is a compact overview of its capabilities: https://mediabunny.dev/llms.txt ## Getting audio duration See [get-audio-duration.md]("
-              },
               {
                 "file": "assets/remotion-icon.svg",
                 "line": 1,
@@ -2422,9 +2416,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "218c2330cfbd51086d86720c5383a21c3239c0ee3dcb6fc7f82978872c81557c"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "aa1e90405480054954fde4a9d1ef4eec1311f65413536ba008d4304600256e04"
       },
       "review": {
         "status": "unreviewed",
@@ -2454,15 +2448,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-render/SKILL.md",
       "slug": "remotion-render",
       "name": "remotion-render",
-      "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+      "description": "Export as video, audio or still",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -2470,23 +2464,23 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "b49eb3c4838f932b9227886a7f225ef0471c0196f5127faef858b3cc14c7c2f5",
-        "bundleHash": "112439addc762045d7dbbe488f306826ae18f22945cb474760b99e46ffdb71e8",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "c73e89afba4a822f9e715a9e3a9c8a4ce5594a1580d2691199fb9e4df12a9b4b",
+        "bundleHash": "9340838e28b79a5c3fdc2a856874eb5c01af67dfd59bc07bccf257b9d397e86d",
         "filesFetched": 5,
         "filesSkipped": 0,
-        "bytesFetched": 27980
+        "bytesFetched": 27938
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 3005,
+          "size": 2963,
           "kind": "skill",
           "scanned": true
         },
@@ -2516,7 +2510,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 752,
+        "bodyTokensEstimate": 741,
         "fileCount": 5,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -2527,7 +2521,7 @@
         "coverage": {
           "filesScanned": 5,
           "filesSkipped": 0,
-          "bytesScanned": 27980,
+          "bytesScanned": 27938,
           "limitations": []
         },
         "flags": [
@@ -2563,9 +2557,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "112439addc762045d7dbbe488f306826ae18f22945cb474760b99e46ffdb71e8"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "9340838e28b79a5c3fdc2a856874eb5c01af67dfd59bc07bccf257b9d397e86d"
       },
       "review": {
         "status": "unreviewed",
@@ -2595,8 +2589,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
@@ -2611,18 +2605,18 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "66667f6663b14756c228c95a616e1b2e64e4b9e77fc417e4710535ec3e93f8dd",
-        "bundleHash": "62ac26281705bfeba1b5b48aad6aa19a03919248bd690a7dbc348f22c9d9980b",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "128573246b083930381174451d216b3de5c7c150a57fb60b1801cfc215315bb9",
+        "bundleHash": "baeb4d9218e1cafcda6c743f68778e9d7a83fc574e5644a4cb137b220935e8ea",
         "filesFetched": 6,
         "filesSkipped": 0,
-        "bytesFetched": 8727
+        "bytesFetched": 8717
       },
       "files": [
         {
@@ -2633,7 +2627,7 @@
         },
         {
           "path": "agents/openai.yaml",
-          "size": 283,
+          "size": 268,
           "kind": "reference",
           "scanned": true
         },
@@ -2657,7 +2651,7 @@
         },
         {
           "path": "rendering.md",
-          "size": 4238,
+          "size": 4243,
           "kind": "reference",
           "scanned": true
         }
@@ -2667,29 +2661,17 @@
         "fileCount": 6,
         "scriptCount": 0,
         "hasNetwork": true,
-        "hasCredentialPatterns": true
+        "hasCredentialPatterns": false
       },
       "scan": {
         "status": "complete",
         "coverage": {
           "filesScanned": 6,
           "filesSkipped": 0,
-          "bytesScanned": 8727,
+          "bytesScanned": 8717,
           "limitations": []
         },
         "flags": [
-          {
-            "code": "CREDENTIAL_ACCESS",
-            "severity": "high",
-            "evidence": [
-              {
-                "file": "rendering.md",
-                "line": 68,
-                "excerpt": "the generated Remotion policy commands. 4. Store credentials in `.env` using `REMOTION_AWS_ACCESS_KEY_ID` and `REMOTION_AWS_SECRET_ACCESS_KE"
-              }
-            ],
-            "note": "References credential files or secret stores."
-          },
           {
             "code": "NETWORK_FETCH",
             "severity": "medium",
@@ -2725,9 +2707,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "62ac26281705bfeba1b5b48aad6aa19a03919248bd690a7dbc348f22c9d9980b"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "baeb4d9218e1cafcda6c743f68778e9d7a83fc574e5644a4cb137b220935e8ea"
       },
       "review": {
         "status": "unreviewed",
@@ -2757,15 +2739,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-studio/SKILL.md",
       "slug": "remotion-studio",
       "name": "remotion-studio",
-      "description": "Preview a Remotion video",
+      "description": "Preview and edit your video",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -2773,29 +2755,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "307da7ddde39bd0baad8c9adb9eddcd474ee496705019fef206453b75ec70d64",
-        "bundleHash": "725ab3c8c9807391e221beadbb5c39f21638c476f23af2a38ee31fa1e79b9c93",
-        "filesFetched": 3,
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "2af4509236c0d19c9763c9a2544899df403fe23cde258d48e0f9c0376de326a3",
+        "bundleHash": "5a6ef8676fa9e63be2c7d6c90a939d66b2b78ca2dc1a19a68c4297d22115bd1f",
+        "filesFetched": 4,
         "filesSkipped": 0,
-        "bytesFetched": 3081
+        "bytesFetched": 4708
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 1541,
+          "size": 1671,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 237,
+          "size": 246,
           "kind": "reference",
           "scanned": true
         },
@@ -2804,11 +2786,17 @@
           "size": 1303,
           "kind": "other",
           "scanned": true
+        },
+        {
+          "path": "markers.md",
+          "size": 1488,
+          "kind": "reference",
+          "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 386,
-        "fileCount": 3,
+        "bodyTokensEstimate": 418,
+        "fileCount": 4,
         "scriptCount": 0,
         "hasNetwork": true,
         "hasCredentialPatterns": false
@@ -2816,9 +2804,9 @@
       "scan": {
         "status": "complete",
         "coverage": {
-          "filesScanned": 3,
+          "filesScanned": 4,
           "filesSkipped": 0,
-          "bytesScanned": 3081,
+          "bytesScanned": 4708,
           "limitations": []
         },
         "flags": [
@@ -2830,6 +2818,11 @@
                 "file": "assets/remotion-icon.svg",
                 "line": 1,
                 "excerpt": "\"100\" height=\"100\" viewBox=\"20 30 363 363\" xmlns=\"http://www.w3.org/2000/svg\"> <title>Remotion</title> <path d=\"M148.332 92.9015C143.307"
+              },
+              {
+                "file": "markers.md",
+                "line": 3,
+                "excerpt": "rkers You can add and read markers ([`<Marker>`](https://www.remotion.dev/docs/marker)) to add, view and remove comments on the timeline."
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -2837,9 +2830,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "725ab3c8c9807391e221beadbb5c39f21638c476f23af2a38ee31fa1e79b9c93"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "5a6ef8676fa9e63be2c7d6c90a939d66b2b78ca2dc1a19a68c4297d22115bd1f"
       },
       "review": {
         "status": "unreviewed",
@@ -2869,15 +2862,15 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     },
     {
       "path": "skills/remotion-upgrade/SKILL.md",
       "slug": "remotion-upgrade",
       "name": "remotion-upgrade",
-      "description": "Upgrade Remotion, and related packages",
+      "description": "Upgrade Remotion and skills",
       "frontmatter": {},
       "license": {
         "spdx": null,
@@ -2885,29 +2878,29 @@
         "source": "none"
       },
       "upstream": {
-        "latestCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "latestCommitAt": "2026-12-14T14:18:01Z",
-        "latestTreeSha": "3826d698333c612a3db64412fe7a4d6dfebbf61c"
+        "latestCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "latestCommitAt": "2026-12-21T15:11:14Z",
+        "latestTreeSha": "4fe2481d1acf654aa3344e961af78a61a9a6960c"
       },
       "snapshot": {
-        "commit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "syncedAt": "2026-12-21T10:48:12.756Z",
-        "skillMdHash": "031a724089f917a786e1cf377cb2da08c9085a31e55f25c329b8539ae11cb975",
-        "bundleHash": "13c8528e18cd2444caba8f44d2208c7db5e5e116c798d39b717d449d491ad187",
+        "commit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "syncedAt": "2026-12-22T10:25:38.356Z",
+        "skillMdHash": "594b864f33583837cc949267845a236e9f61d3eca46c0ef69f6f81c9ee959108",
+        "bundleHash": "41cc83c3786188356043d1215ce3068fbf0f5402c77eaa2088d6b9325ab83453",
         "filesFetched": 3,
         "filesSkipped": 0,
-        "bytesFetched": 3550
+        "bytesFetched": 3458
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 1965,
+          "size": 1887,
           "kind": "skill",
           "scanned": true
         },
         {
           "path": "agents/openai.yaml",
-          "size": 282,
+          "size": 268,
           "kind": "reference",
           "scanned": true
         },
@@ -2919,7 +2912,7 @@
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 492,
+        "bodyTokensEstimate": 472,
         "fileCount": 3,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -2930,7 +2923,7 @@
         "coverage": {
           "filesScanned": 3,
           "filesSkipped": 0,
-          "bytesScanned": 3550,
+          "bytesScanned": 3458,
           "limitations": []
         },
         "flags": [
@@ -2940,7 +2933,7 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 31,
+                "line": 27,
                 "excerpt": "as an additional check. The [Remotion releases](https://github.com/remotion-dev/remotion/releases) contain the changelog and may be usef"
               },
               {
@@ -2954,9 +2947,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:12.756Z",
-        "scannedCommit": "5aa7ec5dea3e3f8dcb97345393b05a4f43648e1a",
-        "scannedBundleHash": "13c8528e18cd2444caba8f44d2208c7db5e5e116c798d39b717d449d491ad187"
+        "scannedAt": "2026-12-22T10:25:38.356Z",
+        "scannedCommit": "2d814248b8204fd4ee081ec67a8d334f020a3b88",
+        "scannedBundleHash": "41cc83c3786188356043d1215ce3068fbf0f5402c77eaa2088d6b9325ab83453"
       },
       "review": {
         "status": "unreviewed",
@@ -2986,8 +2979,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15T04:36:16.281Z",
-        "lastSyncedAt": "2026-12-21T10:48:12.756Z",
-        "upstreamUpdatedAt": "2026-12-14T14:18:04Z"
+        "lastSyncedAt": "2026-12-22T10:25:38.356Z",
+        "upstreamUpdatedAt": "2026-12-21T15:11:16Z"
       }
     }
   ]

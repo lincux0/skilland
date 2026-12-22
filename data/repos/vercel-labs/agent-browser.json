@@ -5,13 +5,13 @@
     "repo": "agent-browser",
     "fullName": "vercel-labs/agent-browser",
     "url": "https://github.com/vercel-labs/agent-browser",
-    "stars": 56625,
+    "stars": 56673,
     "licenseSpdx": "Apache-2.0",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
+    "headCommit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
     "archived": false,
-    "pushedAt": "2026-12-21T03:31:32Z"
+    "pushedAt": "2026-12-22T04:42:00Z"
   },
   "skills": [
     {
@@ -29,13 +29,13 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
-        "latestCommitAt": "2026-12-21T02:25:45Z",
-        "latestTreeSha": "de35e0472fd5a651872d041d3eb451e05c676654"
+        "latestCommit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
+        "latestCommitAt": "2026-12-22T01:25:15Z",
+        "latestTreeSha": "849f8516b9955f440d4052fd90632440560c9a22"
       },
       "snapshot": {
-        "commit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
-        "syncedAt": "2026-12-21T10:48:18.239Z",
+        "commit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
+        "syncedAt": "2026-12-22T10:25:45.716Z",
         "skillMdHash": "5cd77d86dd53dfac68c20f43c52837db19a1847643e310b8d656b4390e15d876",
         "bundleHash": "cf0b8b270c3ff0fd629c5bb2dc88da51a71985658b0432079bb9e0552fefc86d",
         "filesFetched": 1,
@@ -68,8 +68,8 @@
         "flags": [],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:18.239Z",
-        "scannedCommit": "04a1760c08d130cb8d2da1073d1f9cb5a7b6503d",
+        "scannedAt": "2026-12-22T10:25:45.716Z",
+        "scannedCommit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
         "scannedBundleHash": "cf0b8b270c3ff0fd629c5bb2dc88da51a71985658b0432079bb9e0552fefc86d"
       },
       "review": {
@@ -105,8 +105,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-21T10:48:18.239Z",
-        "upstreamUpdatedAt": "2026-12-21T03:31:32Z"
+        "lastSyncedAt": "2026-12-22T10:25:45.716Z",
+        "upstreamUpdatedAt": "2026-12-22T04:42:00Z"
       }
     }
   ]

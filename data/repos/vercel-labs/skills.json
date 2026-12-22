@@ -5,13 +5,13 @@
     "repo": "skills",
     "fullName": "vercel-labs/skills",
     "url": "https://github.com/vercel-labs/skills",
-    "stars": 44504,
+    "stars": 44617,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
-    "headCommit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
+    "headCommit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
     "archived": false,
-    "pushedAt": "2026-12-21T03:04:32Z"
+    "pushedAt": "2026-12-22T08:06:07Z"
   },
   "skills": [
     {
@@ -27,29 +27,29 @@
         "source": "repo"
       },
       "upstream": {
-        "latestCommit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
-        "latestCommitAt": "2026-12-21T03:04:27Z",
-        "latestTreeSha": "3ec7f480201027e56f8b199b64d3cf82a45998e2"
+        "latestCommit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+        "latestCommitAt": "2026-12-22T08:06:02Z",
+        "latestTreeSha": "57d86ab312310ba1c5c2452192907e6bf1c8625b"
       },
       "snapshot": {
-        "commit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
-        "syncedAt": "2026-12-21T10:48:09.039Z",
-        "skillMdHash": "d542de73019c0b1158bd8e16318ec9085bd8a76489cbe2e1516e097a0f72041b",
-        "bundleHash": "d8b022cd3dd1f5ca9569b69826020d0a8cd795c543db070c85660d6fdd3da65e",
+        "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+        "syncedAt": "2026-12-22T10:25:34.477Z",
+        "skillMdHash": "f9b871b279ed2af6400435f7f1ed4168e8e2db9f86b94c4baba0a50a235c09a6",
+        "bundleHash": "4e921957306c97411d1bcca553926acb22610665bbe2182ecc62fc5507678b3c",
         "filesFetched": 1,
         "filesSkipped": 0,
-        "bytesFetched": 5762
+        "bytesFetched": 6197
       },
       "files": [
         {
           "path": "SKILL.md",
-          "size": 5762,
+          "size": 6197,
           "kind": "skill",
           "scanned": true
         }
       ],
       "metrics": {
-        "bodyTokensEstimate": 1441,
+        "bodyTokensEstimate": 1550,
         "fileCount": 1,
         "scriptCount": 0,
         "hasNetwork": true,
@@ -60,7 +60,7 @@
         "coverage": {
           "filesScanned": 1,
           "filesSkipped": 0,
-          "bytesScanned": 5762,
+          "bytesScanned": 6197,
           "limitations": []
         },
         "flags": [
@@ -70,8 +70,8 @@
             "evidence": [
               {
                 "file": "SKILL.md",
-                "line": 30,
-                "excerpt": "pdate all installed skills **Browse skills at:** https://skills.sh/ ## How to Help Users Find Skills ### Step 1: Understand What They N"
+                "line": 33,
+                "excerpt": "oject skills are detected. **Browse skills at:** https://skills.sh/ ## How to Help Users Find Skills ### Step 1: Understand What They N"
               }
             ],
             "note": "Mentions network access or a network tool."
@@ -79,9 +79,9 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2026-12-21T10:48:09.039Z",
-        "scannedCommit": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75",
-        "scannedBundleHash": "d8b022cd3dd1f5ca9569b69826020d0a8cd795c543db070c85660d6fdd3da65e"
+        "scannedAt": "2026-12-22T10:25:34.477Z",
+        "scannedCommit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
+        "scannedBundleHash": "4e921957306c97411d1bcca553926acb22610665bbe2182ecc62fc5507678b3c"
       },
       "review": {
         "status": "unreviewed",
@@ -114,8 +114,8 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2026-12-21T10:48:09.039Z",
-        "upstreamUpdatedAt": "2026-12-21T03:04:32Z"
+        "lastSyncedAt": "2026-12-22T10:25:34.477Z",
+        "upstreamUpdatedAt": "2026-12-22T08:06:07Z"
       }
     }
   ]
