@@ -522,10 +522,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-captions": {
-    "zh": "字幕的转写、显示与动画。",
-    "source": "5f7ebf06a3245590",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "添加标题并设置样式",
+    "source": "7e7cfa06a7f810a0",
+    "provider": "google",
+    "at": "2026-12-23T10:20:48.062Z"
   },
   "remotion-dev/skills/remotion-create": {
     "zh": "创建一支新的 Remotion 视频。",
@@ -540,34 +540,34 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-elements": {
-    "zh": "使用“npx remotion elements use”将 Elements、可重用视频组件（例如标题、背景、图表和标题样式）安装到 Remotion 项目中。使用“npx remotion elements add-library”在 Remotion Studio 中注册元素库。当给定元素页面 URL 或元素库 URL 或视频需要现成组件时使用。",
-    "source": "cc276ed23b802909",
+    "zh": "查找并导入其他人共享的元素",
+    "source": "818e1c937a1e0926",
     "provider": "google",
-    "at": "2026-11-25T13:07:50.102Z"
+    "at": "2026-12-23T10:20:48.500Z"
   },
   "remotion-dev/skills/remotion-interactivity": {
-    "zh": "按 Remotion Studio 可编辑的方式组织图层、时间与样式。",
-    "source": "1044d1f8bbaeb166",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "结构标记，使其可在 Remotion Studio 中编辑",
+    "source": "92c79eacba489ce4",
+    "provider": "google",
+    "at": "2026-12-23T10:20:49.149Z"
   },
   "remotion-dev/skills/remotion-license": {
-    "zh": "回答 Remotion 许可问题、创建用于签出的项目、打开已配置许可证的签出以及管理项目成员和邀请。",
-    "source": "9cf974ff332a1d47",
+    "zh": "了解 Remotion 的许可证并购买公司许可证",
+    "source": "78b58343709f80fd",
     "provider": "google",
-    "at": "2026-12-14T19:32:50.735Z"
+    "at": "2026-12-23T10:20:49.670Z"
   },
   "remotion-dev/skills/remotion-maps": {
-    "zh": "Remotion 地图动画的实践知识。",
-    "source": "c222ca5bcee2b1e2",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "创建地图视频",
+    "source": "c62a9226eda402a3",
+    "provider": "google",
+    "at": "2026-12-23T10:20:50.195Z"
   },
   "remotion-dev/skills/remotion-markup": {
-    "zh": "内容、动画与效果的最佳实践。",
-    "source": "377c686049df2381",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "编写远程标记的最佳实践",
+    "source": "6b28b5022657f40b",
+    "provider": "google",
+    "at": "2026-12-23T10:20:50.689Z"
   },
   "remotion-dev/skills/remotion-multimedia": {
     "zh": "与 Mediabunny 协作处理多媒体。",
@@ -576,10 +576,10 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-render": {
-    "zh": "导出 Remotion 视频、静态图像或可编辑的 OpenTimelineIO 时间线",
-    "source": "2a2851f2f33a82c9",
+    "zh": "导出为视频、音频或静态图像",
+    "source": "f16142bcee47e25a",
     "provider": "google",
-    "at": "2026-11-16T11:37:36.538Z"
+    "at": "2026-12-23T10:20:51.207Z"
   },
   "remotion-dev/skills/remotion-saas": {
     "zh": "用 Remotion 构建应用。",
@@ -588,16 +588,16 @@
     "at": "2026-11-15T13:12:02.477Z"
   },
   "remotion-dev/skills/remotion-studio": {
-    "zh": "预览 Remotion 视频。",
-    "source": "17cda31fe72a619b",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "预览和编辑您的视频",
+    "source": "12cddd7f3c0701c9",
+    "provider": "google",
+    "at": "2026-12-23T10:20:51.707Z"
   },
   "remotion-dev/skills/remotion-upgrade": {
-    "zh": "升级 Remotion 及相关依赖包。",
-    "source": "a6d7dbca2e943c41",
-    "provider": "manual",
-    "at": "2026-11-15T13:12:02.477Z"
+    "zh": "升级远程和技能",
+    "source": "1e7cb92cffd484fd",
+    "provider": "google",
+    "at": "2026-12-23T10:20:52.211Z"
   },
   "shadcn-ui/ui/migrate-radix-to-base": {
     "zh": "把 React 项目与组件从 Radix UI 迁移到 Base UI，支持单个组件或整个项目。",
