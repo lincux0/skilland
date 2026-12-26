@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T10:44:30.111Z",
+  "generatedAt": "2026-12-26T10:14:04.537Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -67,9 +67,9 @@
     },
     {
       "fullName": "vercel-labs/agent-browser",
-      "commit": "335ab46ba904ae5f899f7024edbcd93d2464e705",
+      "commit": "e461e8e92fc8b90d1952259f52b0351045ee6594",
       "mode": "tarball",
-      "tarballBytes": 5880777,
+      "tarballBytes": 5933682,
       "skills": 1,
       "treeTruncated": false
     },
