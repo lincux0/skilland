@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:19:55.038Z",
+  "generatedAt": "2027-01-02T10:32:52.616Z",
   "repos": [
     {
       "fullName": "anthropics/skills",
@@ -59,7 +59,7 @@
     },
     {
       "fullName": "shadcn-ui/ui",
-      "commit": "8e277dbcc3cb2753c3f0354455338f68443e63f8",
+      "commit": "9e3d25c63d68a5ea920675164d574a1a7b495029",
       "mode": "api",
       "tarballBytes": 0,
       "skills": 2,
@@ -75,9 +75,9 @@
     },
     {
       "fullName": "mattpocock/skills",
-      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "commit": "31cbe8df0ed5952069e307cc69775f5483538306",
       "mode": "tarball",
-      "tarballBytes": 291104,
+      "tarballBytes": 289954,
       "skills": 39,
       "treeTruncated": false
     }

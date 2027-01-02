@@ -5,7 +5,7 @@
     "repo": "skills",
     "fullName": "vercel-labs/skills",
     "url": "https://github.com/vercel-labs/skills",
-    "stars": 46013,
+    "stars": 46143,
     "licenseSpdx": "MIT",
     "licenseStatus": "permissive",
     "defaultBranch": "main",
@@ -33,7 +33,7 @@
       },
       "snapshot": {
         "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
-        "syncedAt": "2027-01-01T11:19:58.597Z",
+        "syncedAt": "2027-01-02T10:32:56.247Z",
         "skillMdHash": "f519e586c7ddcb05ef62f226f09467e2a4beeb948f120ba55b97f6c8bc2c1325",
         "bundleHash": "c906b99fbf78f036138b2efb0ad06e6f517132d04b4e4e2a144e17156dacf355",
         "filesFetched": 1,
@@ -79,7 +79,7 @@
         ],
         "scannerVersion": "2.0.0",
         "rulesetVersion": "2.0.0",
-        "scannedAt": "2027-01-01T11:19:58.597Z",
+        "scannedAt": "2027-01-02T10:32:56.247Z",
         "scannedCommit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
         "scannedBundleHash": "c906b99fbf78f036138b2efb0ad06e6f517132d04b4e4e2a144e17156dacf355"
       },
@@ -114,7 +114,7 @@
       "status": "draft",
       "timestamps": {
         "firstSeenAt": "2026-11-15",
-        "lastSyncedAt": "2027-01-01T11:19:58.597Z",
+        "lastSyncedAt": "2027-01-02T10:32:56.247Z",
         "upstreamUpdatedAt": "2026-12-29T10:14:17Z"
       }
     }
